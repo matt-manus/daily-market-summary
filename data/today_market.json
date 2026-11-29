@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_hkt": "2026-11-28 11:37",
-    "generated_et": "2026-11-27 22:37",
-    "date": "2026-11-27",
+    "generated_hkt": "2026-11-29 10:43",
+    "generated_et": "2026-11-28 21:43",
+    "date": "2026-11-28",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-11-28 11:37:59 HKT"
+    "last_updated_hkt": "2026-11-29 10:43:47 HKT"
   },
   "macro": {
     "VIX": {
@@ -15,8 +15,8 @@
       "change_1d_pct": -11.16
     },
     "DXY": {
-      "price": 104.014,
-      "change_1d": 0.344,
+      "price": 104.01,
+      "change_1d": 0.34,
       "change_1d_pct": 0.33
     },
     "TNX_10Y": {
@@ -25,9 +25,9 @@
       "change_1d_pct": 1.82
     },
     "GOLD": {
-      "price": 3668.5,
-      "change_1d": 132.7,
-      "change_1d_pct": 3.75
+      "price": 3639.6001,
+      "change_1d": 103.8001,
+      "change_1d_pct": 2.94
     },
     "OIL_WTI": {
       "price": 83.08,
@@ -35,9 +35,9 @@
       "change_1d_pct": -0.72
     },
     "BTC": {
-      "price": 59909.6914,
-      "change_1d": -585.0195,
-      "change_1d_pct": -0.97
+      "price": 59243.4102,
+      "change_1d": -622.9609,
+      "change_1d_pct": -1.04
     }
   },
   "indices": {
@@ -1315,7 +1315,7 @@
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-11-28 11:37:59 HKT",
+  "last_updated_hkt": "2026-11-29 10:43:47 HKT",
   "thematic": [
     {
       "symbol": "XLP",
