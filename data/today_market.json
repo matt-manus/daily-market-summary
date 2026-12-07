@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_hkt": "2026-12-06 10:51",
-    "generated_et": "2026-12-05 21:51",
-    "date": "2026-12-05",
+    "generated_hkt": "2026-12-07 10:56",
+    "generated_et": "2026-12-06 21:56",
+    "date": "2026-12-06",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-12-06 10:51:52 HKT"
+    "last_updated_hkt": "2026-12-07 10:56:42 HKT"
   },
   "macro": {
     "VIX": {
@@ -15,9 +15,9 @@
       "change_1d_pct": 17.39
     },
     "DXY": {
-      "price": 104.9,
-      "change_1d": -0.14,
-      "change_1d_pct": -0.13
+      "price": 105.035,
+      "change_1d": 0.135,
+      "change_1d_pct": 0.13
     },
     "TNX_10Y": {
       "price": 5.022,
@@ -25,19 +25,19 @@
       "change_1d_pct": -1.06
     },
     "GOLD": {
-      "price": 3783.3,
-      "change_1d": 12.4001,
-      "change_1d_pct": 0.33
+      "price": 3796.1001,
+      "change_1d": 12.8001,
+      "change_1d_pct": 0.34
     },
     "OIL_WTI": {
-      "price": 83.15,
-      "change_1d": -1.21,
-      "change_1d_pct": -1.43
+      "price": 84.17,
+      "change_1d": 1.02,
+      "change_1d_pct": 1.23
     },
     "BTC": {
-      "price": 43791.4883,
-      "change_1d": -1566.8008,
-      "change_1d_pct": -3.45
+      "price": 47114.1914,
+      "change_1d": 4095.8555,
+      "change_1d_pct": 9.52
     }
   },
   "indices": {
@@ -123,8 +123,8 @@
       "ad_detail": {
         "advances": 842,
         "declines": 1063,
-        "unchanged": 34,
-        "total": 1939,
+        "unchanged": 33,
+        "total": 1938,
         "ad_ratio": 0.792,
         "source": "Finviz screener (Russell 2000)"
       }
@@ -1251,12 +1251,12 @@
       "source": "yfinance DJI-30 components"
     },
     "russell2000": {
-      "total": 1939,
+      "total": 1938,
       "above_20ma": 952,
-      "above_50ma": 779,
-      "above_200ma": 755,
+      "above_50ma": 778,
+      "above_200ma": 754,
       "pct_above_20ma": 49.1,
-      "pct_above_50ma": 40.2,
+      "pct_above_50ma": 40.1,
       "pct_above_200ma": 38.9
     },
     "source": "Finviz Screener v4.1 (with retry)",
@@ -1285,8 +1285,8 @@
       "IWM": {
         "advances": 842,
         "declines": 1063,
-        "unchanged": 34,
-        "total": 1939,
+        "unchanged": 33,
+        "total": 1938,
         "ad_ratio": 0.792,
         "source": "Finviz screener (Russell 2000)"
       },
@@ -1309,13 +1309,13 @@
   "stockbee_mm": {
     "source": "Stockbee Market Monitor (dynamic via stockbee_mm.json)",
     "latest_date": "12/4/2026",
-    "t2108": 42.3,
-    "up_4_plus": 158,
-    "down_4_plus": 292,
+    "t2108": 42.39,
+    "up_4_plus": 159,
+    "down_4_plus": 303,
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-12-06 10:51:52 HKT",
+  "last_updated_hkt": "2026-12-07 10:56:42 HKT",
   "thematic": [
     {
       "symbol": "BUG",
