@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_hkt": "2026-12-12 19:34",
-    "generated_et": "2026-12-12 06:34",
-    "date": "2026-12-12",
+    "generated_hkt": "2026-12-13 17:20",
+    "generated_et": "2026-12-13 04:20",
+    "date": "2026-12-13",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-12-12 19:34:46 HKT"
+    "last_updated_hkt": "2026-12-13 17:20:50 HKT"
   },
   "macro": {
     "VIX": {
@@ -35,9 +35,9 @@
       "change_1d_pct": -5.75
     },
     "BTC": {
-      "price": 47726.9219,
-      "change_1d": 796.4766,
-      "change_1d_pct": 1.7
+      "price": 48257.7109,
+      "change_1d": 655.6484,
+      "change_1d_pct": 1.38
     }
   },
   "indices": {
@@ -123,8 +123,8 @@
       "ad_detail": {
         "advances": 888,
         "declines": 1025,
-        "unchanged": 25,
-        "total": 1938,
+        "unchanged": 24,
+        "total": 1937,
         "ad_ratio": 0.866,
         "source": "Finviz screener (Russell 2000)"
       }
@@ -159,7 +159,7 @@
       "name": "20+ Year Treasury Bond",
       "price": 81.78,
       "change_1d_pct": 0.28,
-      "rsi14": 60.4121,
+      "rsi14": 60.4122,
       "ma20": 80.5229,
       "ma50": 79.9315,
       "ma200": 81.9456,
@@ -478,6 +478,25 @@
       "change_ytd_pct": "-"
     },
     {
+      "symbol": "QTUM",
+      "name": "Quantum Computing & ML",
+      "price": 122.82,
+      "change_1d_pct": 0.52,
+      "rsi14": 45.2112,
+      "ma20": 123.4425,
+      "ma50": 133.3442,
+      "ma200": 138.5909,
+      "vs_ma20_pct": -0.5,
+      "vs_ma50_pct": -7.89,
+      "vs_ma200_pct": -11.38,
+      "vs20ma": "Red",
+      "status": "BELOW ALL",
+      "change_1w_pct": "-",
+      "change_1m_pct": "-",
+      "change_3m_pct": "-",
+      "change_ytd_pct": "-"
+    },
+    {
       "symbol": "PAVE",
       "name": "Infrastructure",
       "price": 51.47,
@@ -567,25 +586,6 @@
       "vs_ma200_pct": -17.44,
       "vs20ma": "Red",
       "status": "BELOW ALL",
-      "change_1w_pct": "-",
-      "change_1m_pct": "-",
-      "change_3m_pct": "-",
-      "change_ytd_pct": "-"
-    },
-    {
-      "symbol": "XRT",
-      "name": "Retail",
-      "price": 86.15,
-      "change_1d_pct": 1.2,
-      "rsi14": 44.1466,
-      "ma20": 88.129,
-      "ma50": 87.7796,
-      "ma200": 85.5022,
-      "vs_ma20_pct": -2.25,
-      "vs_ma50_pct": -1.86,
-      "vs_ma200_pct": 0.76,
-      "vs20ma": "Red",
-      "status": "MIXED",
       "change_1w_pct": "-",
       "change_1m_pct": "-",
       "change_3m_pct": "-",
@@ -1232,12 +1232,12 @@
       "source": "yfinance DJI-30 components"
     },
     "russell2000": {
-      "total": 1938,
+      "total": 1937,
       "above_20ma": 544,
       "above_50ma": 555,
       "above_200ma": 605,
       "pct_above_20ma": 28.1,
-      "pct_above_50ma": 28.6,
+      "pct_above_50ma": 28.7,
       "pct_above_200ma": 31.2
     },
     "source": "Finviz Screener v4.1 (with retry)",
@@ -1266,8 +1266,8 @@
       "IWM": {
         "advances": 888,
         "declines": 1025,
-        "unchanged": 25,
-        "total": 1938,
+        "unchanged": 24,
+        "total": 1937,
         "ad_ratio": 0.866,
         "source": "Finviz screener (Russell 2000)"
       },
@@ -1289,14 +1289,14 @@
   },
   "stockbee_mm": {
     "source": "Stockbee Market Monitor (dynamic via stockbee_mm.json)",
-    "latest_date": "12/10/2026",
-    "t2108": 27.63,
-    "up_4_plus": 102,
-    "down_4_plus": 657,
+    "latest_date": "12/11/2026",
+    "t2108": 27.83,
+    "up_4_plus": 232,
+    "down_4_plus": 430,
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-12-12 19:34:46 HKT",
+  "last_updated_hkt": "2026-12-13 17:20:50 HKT",
   "thematic": [
     {
       "symbol": "TLT",
@@ -1418,6 +1418,13 @@
       "vs_200ma": -14.15
     },
     {
+      "symbol": "QTUM",
+      "price": 122.82,
+      "vs_20ma": -0.5,
+      "vs_50ma": -7.89,
+      "vs_200ma": -11.38
+    },
+    {
       "symbol": "PAVE",
       "price": 51.47,
       "vs_20ma": -1.5,
@@ -1451,13 +1458,6 @@
       "vs_20ma": -1.01,
       "vs_50ma": -8.67,
       "vs_200ma": -17.44
-    },
-    {
-      "symbol": "XRT",
-      "price": 86.15,
-      "vs_20ma": -2.25,
-      "vs_50ma": -1.86,
-      "vs_200ma": 0.76
     },
     {
       "symbol": "IGV",
