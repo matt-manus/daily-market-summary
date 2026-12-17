@@ -1,21 +1,58 @@
 [
   {
+    "Date": "12/16/2026",
+    "Number of stocks up 4% plus today": "362",
+    "Number of stocks down 4% plus today": "247",
+    "5 day ratio": "0.53",
+    "10 day  ratio": "0.63",
+    "Number of stocks up 25% plus in a quarter": "797",
+    "Number of stocks down 25% + in a quarter": "1613",
+    "Number of stocks up 25% + in a month": "101",
+    "Number of stocks down 25% + in a month": "116",
+    "Number of stocks up 50% + in a month": "24",
+    "Number of stocks down 50% + in a month": "38",
+    "Number of stocks up 13% + in 34 days": "1110",
+    "Number of stocks down 13% + in 34 days": "2446",
+    "Worden Common stock universe": "6535",
+    "T2108": "19.93",
+    "S&P": "6,970.32",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "none",
+      "Number of stocks down 25% + in a quarter": "none",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "green",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:19.034001"
+  },
+  {
     "Date": "12/15/2026",
-    "Number of stocks up 4% plus today": "181",
-    "Number of stocks down 4% plus today": "332",
+    "Number of stocks up 4% plus today": "183",
+    "Number of stocks down 4% plus today": "335",
     "5 day ratio": "0.57",
     "10 day  ratio": "0.64",
     "Number of stocks up 25% plus in a quarter": "765",
-    "Number of stocks down 25% + in a quarter": "1674",
+    "Number of stocks down 25% + in a quarter": "1673",
     "Number of stocks up 25% + in a month": "83",
     "Number of stocks down 25% + in a month": "153",
     "Number of stocks up 50% + in a month": "26",
     "Number of stocks down 50% + in a month": "43",
     "Number of stocks up 13% + in 34 days": "1070",
-    "Number of stocks down 13% + in 34 days": "2509",
-    "Worden Common stock universe": "6537",
-    "T2108": "19.16",
-    "S&P": "6,893.32",
+    "Number of stocks down 13% + in 34 days": "2508",
+    "Worden Common stock universe": "6535",
+    "T2108": "19.72",
+    "S&P": "6,893.46",
     "colors": {
       "Date": "none",
       "Number of stocks up 4% plus today": "none",
@@ -34,7 +71,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.065290"
+    "last_success_time": "2026-12-17T01:58:19.134309"
   },
   {
     "Date": "12/14/2026",
@@ -71,7 +108,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.146555"
+    "last_success_time": "2026-12-17T01:58:19.217462"
   },
   {
     "Date": "12/11/2026",
@@ -108,7 +145,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.210059"
+    "last_success_time": "2026-12-17T01:58:19.302761"
   },
   {
     "Date": "12/10/2026",
@@ -145,7 +182,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.273800"
+    "last_success_time": "2026-12-17T01:58:19.384793"
   },
   {
     "Date": "12/9/2026",
@@ -182,7 +219,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.336554"
+    "last_success_time": "2026-12-17T01:58:19.461049"
   },
   {
     "Date": "12/8/2026",
@@ -219,7 +256,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.399701"
+    "last_success_time": "2026-12-17T01:58:19.533194"
   },
   {
     "Date": "12/7/2026",
@@ -256,7 +293,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.461482"
+    "last_success_time": "2026-12-17T01:58:19.605630"
   },
   {
     "Date": "12/4/2026",
@@ -293,7 +330,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.520850"
+    "last_success_time": "2026-12-17T01:58:19.674957"
   },
   {
     "Date": "12/3/2026",
@@ -330,7 +367,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.579791"
+    "last_success_time": "2026-12-17T01:58:19.744819"
   },
   {
     "Date": "12/2/2026",
@@ -367,7 +404,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.636985"
+    "last_success_time": "2026-12-17T01:58:19.816889"
   },
   {
     "Date": "12/1/2026",
@@ -404,7 +441,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.696040"
+    "last_success_time": "2026-12-17T01:58:19.891703"
   },
   {
     "Date": "11/30/2026",
@@ -441,7 +478,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.754260"
+    "last_success_time": "2026-12-17T01:58:19.969571"
   },
   {
     "Date": "11/27/2026",
@@ -478,7 +515,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.813053"
+    "last_success_time": "2026-12-17T01:58:20.040815"
   },
   {
     "Date": "11/25/2026",
@@ -515,7 +552,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.881573"
+    "last_success_time": "2026-12-17T01:58:20.113619"
   },
   {
     "Date": "11/24/2026",
@@ -552,7 +589,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.940868"
+    "last_success_time": "2026-12-17T01:58:20.184589"
   },
   {
     "Date": "11/23/2026",
@@ -589,7 +626,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:07.999620"
+    "last_success_time": "2026-12-17T01:58:20.255121"
   },
   {
     "Date": "11/20/2026",
@@ -626,7 +663,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.056827"
+    "last_success_time": "2026-12-17T01:58:20.324604"
   },
   {
     "Date": "11/19/2026",
@@ -663,7 +700,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.117279"
+    "last_success_time": "2026-12-17T01:58:20.395155"
   },
   {
     "Date": "11/18/2026",
@@ -700,7 +737,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.174177"
+    "last_success_time": "2026-12-17T01:58:20.463973"
   },
   {
     "Date": "11/17/2026",
@@ -737,7 +774,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.234782"
+    "last_success_time": "2026-12-17T01:58:20.533982"
   },
   {
     "Date": "11/16/2026",
@@ -774,7 +811,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.290759"
+    "last_success_time": "2026-12-17T01:58:20.605998"
   },
   {
     "Date": "11/13/2026",
@@ -811,7 +848,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.347295"
+    "last_success_time": "2026-12-17T01:58:20.677092"
   },
   {
     "Date": "11/12/2026",
@@ -848,7 +885,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.405559"
+    "last_success_time": "2026-12-17T01:58:20.750499"
   },
   {
     "Date": "11/11/2026",
@@ -885,7 +922,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.461749"
+    "last_success_time": "2026-12-17T01:58:20.821680"
   },
   {
     "Date": "11/10/2026",
@@ -922,7 +959,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.518780"
+    "last_success_time": "2026-12-17T01:58:20.908250"
   },
   {
     "Date": "11/9/2026",
@@ -959,7 +996,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.587572"
+    "last_success_time": "2026-12-17T01:58:20.975817"
   },
   {
     "Date": "11/6/2026",
@@ -996,7 +1033,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.644435"
+    "last_success_time": "2026-12-17T01:58:21.044600"
   },
   {
     "Date": "11/5/2026",
@@ -1033,7 +1070,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.699754"
+    "last_success_time": "2026-12-17T01:58:21.112857"
   },
   {
     "Date": "11/4/2026",
@@ -1070,7 +1107,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.755001"
+    "last_success_time": "2026-12-17T01:58:21.191936"
   },
   {
     "Date": "11/3/2026",
@@ -1107,7 +1144,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.815718"
+    "last_success_time": "2026-12-17T01:58:21.261525"
   },
   {
     "Date": "11/2/2026",
@@ -1144,7 +1181,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.876240"
+    "last_success_time": "2026-12-17T01:58:21.336753"
   },
   {
     "Date": "10/30/2026",
@@ -1181,7 +1218,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.937293"
+    "last_success_time": "2026-12-17T01:58:21.405588"
   },
   {
     "Date": "10/29/2026",
@@ -1218,7 +1255,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:08.999212"
+    "last_success_time": "2026-12-17T01:58:21.473311"
   },
   {
     "Date": "10/28/2026",
@@ -1255,7 +1292,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.056090"
+    "last_success_time": "2026-12-17T01:58:21.555474"
   },
   {
     "Date": "10/27/2026",
@@ -1292,7 +1329,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.114472"
+    "last_success_time": "2026-12-17T01:58:21.623996"
   },
   {
     "Date": "10/26/2026",
@@ -1329,7 +1366,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.172610"
+    "last_success_time": "2026-12-17T01:58:21.693962"
   },
   {
     "Date": "10/23/2026",
@@ -1366,7 +1403,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.230216"
+    "last_success_time": "2026-12-17T01:58:21.766375"
   },
   {
     "Date": "10/22/2026",
@@ -1403,7 +1440,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.292739"
+    "last_success_time": "2026-12-17T01:58:21.840973"
   },
   {
     "Date": "10/21/2026",
@@ -1440,7 +1477,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.349247"
+    "last_success_time": "2026-12-17T01:58:21.908504"
   },
   {
     "Date": "10/20/2026",
@@ -1477,7 +1514,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.408577"
+    "last_success_time": "2026-12-17T01:58:21.976488"
   },
   {
     "Date": "10/19/2026",
@@ -1514,7 +1551,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.462993"
+    "last_success_time": "2026-12-17T01:58:22.041214"
   },
   {
     "Date": "10/16/2026",
@@ -1551,7 +1588,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.518455"
+    "last_success_time": "2026-12-17T01:58:22.107490"
   },
   {
     "Date": "10/15/2026",
@@ -1588,7 +1625,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.575385"
+    "last_success_time": "2026-12-17T01:58:22.177030"
   },
   {
     "Date": "10/14/2026",
@@ -1625,7 +1662,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.634304"
+    "last_success_time": "2026-12-17T01:58:22.242621"
   },
   {
     "Date": "10/13/2026",
@@ -1662,7 +1699,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.689287"
+    "last_success_time": "2026-12-17T01:58:22.310982"
   },
   {
     "Date": "10/12/2026",
@@ -1699,7 +1736,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.745314"
+    "last_success_time": "2026-12-17T01:58:22.381388"
   },
   {
     "Date": "10/9/2026",
@@ -1736,7 +1773,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.801166"
+    "last_success_time": "2026-12-17T01:58:22.446423"
   },
   {
     "Date": "10/8/2026",
@@ -1773,7 +1810,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.856715"
+    "last_success_time": "2026-12-17T01:58:22.514285"
   },
   {
     "Date": "10/7/2026",
@@ -1810,7 +1847,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.912383"
+    "last_success_time": "2026-12-17T01:58:22.597902"
   },
   {
     "Date": "10/6/2026",
@@ -1847,7 +1884,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:09.983784"
+    "last_success_time": "2026-12-17T01:58:22.662941"
   },
   {
     "Date": "10/5/2026",
@@ -1884,7 +1921,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.038771"
+    "last_success_time": "2026-12-17T01:58:22.731704"
   },
   {
     "Date": "10/2/2026",
@@ -1921,7 +1958,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.094050"
+    "last_success_time": "2026-12-17T01:58:22.802609"
   },
   {
     "Date": "10/1/2026",
@@ -1958,7 +1995,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.150120"
+    "last_success_time": "2026-12-17T01:58:22.870111"
   },
   {
     "Date": "9/30/2026",
@@ -1995,7 +2032,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.206552"
+    "last_success_time": "2026-12-17T01:58:22.934299"
   },
   {
     "Date": "9/29/2026",
@@ -2032,7 +2069,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.263292"
+    "last_success_time": "2026-12-17T01:58:23.003204"
   },
   {
     "Date": "9/28/2026",
@@ -2069,7 +2106,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.322138"
+    "last_success_time": "2026-12-17T01:58:23.065495"
   },
   {
     "Date": "9/25/2026",
@@ -2106,7 +2143,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.379590"
+    "last_success_time": "2026-12-17T01:58:23.130314"
   },
   {
     "Date": "9/24/2026",
@@ -2143,7 +2180,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.436224"
+    "last_success_time": "2026-12-17T01:58:23.194738"
   },
   {
     "Date": "9/23/2026",
@@ -2180,7 +2217,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.493054"
+    "last_success_time": "2026-12-17T01:58:23.258161"
   },
   {
     "Date": "9/22/2026",
@@ -2217,7 +2254,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.548402"
+    "last_success_time": "2026-12-17T01:58:23.330422"
   },
   {
     "Date": "9/21/2026",
@@ -2254,7 +2291,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.604080"
+    "last_success_time": "2026-12-17T01:58:23.393439"
   },
   {
     "Date": "9/18/2026",
@@ -2291,7 +2328,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.663640"
+    "last_success_time": "2026-12-17T01:58:23.455375"
   },
   {
     "Date": "9/17/2026",
@@ -2328,7 +2365,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.719009"
+    "last_success_time": "2026-12-17T01:58:23.518008"
   },
   {
     "Date": "9/16/2026",
@@ -2365,7 +2402,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.774825"
+    "last_success_time": "2026-12-17T01:58:23.579213"
   },
   {
     "Date": "9/15/2026",
@@ -2402,7 +2439,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.831103"
+    "last_success_time": "2026-12-17T01:58:23.640950"
   },
   {
     "Date": "9/14/2026",
@@ -2439,7 +2476,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.886510"
+    "last_success_time": "2026-12-17T01:58:23.708748"
   },
   {
     "Date": "9/11/2026",
@@ -2476,7 +2513,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:10.947125"
+    "last_success_time": "2026-12-17T01:58:23.771335"
   },
   {
     "Date": "9/10/2026",
@@ -2513,7 +2550,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.003493"
+    "last_success_time": "2026-12-17T01:58:23.835413"
   },
   {
     "Date": "9/9/2026",
@@ -2550,7 +2587,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.060282"
+    "last_success_time": "2026-12-17T01:58:23.900275"
   },
   {
     "Date": "9/8/2026",
@@ -2587,7 +2624,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.116444"
+    "last_success_time": "2026-12-17T01:58:23.965734"
   },
   {
     "Date": "9/4/2026",
@@ -2624,7 +2661,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.173287"
+    "last_success_time": "2026-12-17T01:58:24.031609"
   },
   {
     "Date": "9/3/2026",
@@ -2661,7 +2698,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.229710"
+    "last_success_time": "2026-12-17T01:58:24.099814"
   },
   {
     "Date": "9/2/2026",
@@ -2698,7 +2735,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.290127"
+    "last_success_time": "2026-12-17T01:58:24.161818"
   },
   {
     "Date": "9/1/2026",
@@ -2735,7 +2772,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.346374"
+    "last_success_time": "2026-12-17T01:58:24.221981"
   },
   {
     "Date": "8/31/2026",
@@ -2772,7 +2809,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.401919"
+    "last_success_time": "2026-12-17T01:58:24.281437"
   },
   {
     "Date": "8/28/2026",
@@ -2809,7 +2846,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.457480"
+    "last_success_time": "2026-12-17T01:58:24.343409"
   },
   {
     "Date": "8/27/2026",
@@ -2846,7 +2883,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.512918"
+    "last_success_time": "2026-12-17T01:58:24.427185"
   },
   {
     "Date": "8/26/2026",
@@ -2883,7 +2920,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.570824"
+    "last_success_time": "2026-12-17T01:58:24.492803"
   },
   {
     "Date": "8/25/2026",
@@ -2920,7 +2957,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.641708"
+    "last_success_time": "2026-12-17T01:58:24.559380"
   },
   {
     "Date": "8/24/2026",
@@ -2957,7 +2994,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.700900"
+    "last_success_time": "2026-12-17T01:58:24.628518"
   },
   {
     "Date": "8/21/2026",
@@ -2994,7 +3031,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.757732"
+    "last_success_time": "2026-12-17T01:58:24.697732"
   },
   {
     "Date": "8/20/2026",
@@ -3031,7 +3068,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.814479"
+    "last_success_time": "2026-12-17T01:58:24.764796"
   },
   {
     "Date": "8/19/2026",
@@ -3068,7 +3105,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.870644"
+    "last_success_time": "2026-12-17T01:58:24.829394"
   },
   {
     "Date": "8/18/2026",
@@ -3105,7 +3142,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.926492"
+    "last_success_time": "2026-12-17T01:58:24.898873"
   },
   {
     "Date": "8/17/2026",
@@ -3142,7 +3179,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:11.985323"
+    "last_success_time": "2026-12-17T01:58:24.965566"
   },
   {
     "Date": "8/14/2026",
@@ -3179,7 +3216,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.041590"
+    "last_success_time": "2026-12-17T01:58:25.030737"
   },
   {
     "Date": "8/13/2026",
@@ -3216,7 +3253,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.096197"
+    "last_success_time": "2026-12-17T01:58:25.094946"
   },
   {
     "Date": "8/12/2026",
@@ -3253,7 +3290,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.151348"
+    "last_success_time": "2026-12-17T01:58:25.161109"
   },
   {
     "Date": "8/11/2026",
@@ -3290,7 +3327,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.206869"
+    "last_success_time": "2026-12-17T01:58:25.228233"
   },
   {
     "Date": "8/10/2026",
@@ -3327,7 +3364,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.262635"
+    "last_success_time": "2026-12-17T01:58:25.293485"
   },
   {
     "Date": "8/7/2026",
@@ -3364,7 +3401,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.323094"
+    "last_success_time": "2026-12-17T01:58:25.357396"
   },
   {
     "Date": "8/6/2026",
@@ -3401,7 +3438,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.378226"
+    "last_success_time": "2026-12-17T01:58:25.423074"
   },
   {
     "Date": "8/5/2026",
@@ -3438,7 +3475,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.432644"
+    "last_success_time": "2026-12-17T01:58:25.487564"
   },
   {
     "Date": "8/4/2026",
@@ -3475,7 +3512,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.488313"
+    "last_success_time": "2026-12-17T01:58:25.552399"
   },
   {
     "Date": "8/3/2026",
@@ -3512,7 +3549,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.545411"
+    "last_success_time": "2026-12-17T01:58:25.626342"
   },
   {
     "Date": "7/31/2026",
@@ -3549,7 +3586,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.604339"
+    "last_success_time": "2026-12-17T01:58:25.691396"
   },
   {
     "Date": "7/30/2026",
@@ -3586,7 +3623,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.660749"
+    "last_success_time": "2026-12-17T01:58:25.754743"
   },
   {
     "Date": "7/29/2026",
@@ -3623,7 +3660,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.716815"
+    "last_success_time": "2026-12-17T01:58:25.818643"
   },
   {
     "Date": "7/28/2026",
@@ -3660,7 +3697,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.772074"
+    "last_success_time": "2026-12-17T01:58:25.882764"
   },
   {
     "Date": "7/27/2026",
@@ -3697,7 +3734,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.828048"
+    "last_success_time": "2026-12-17T01:58:25.947243"
   },
   {
     "Date": "7/24/2026",
@@ -3734,7 +3771,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.883704"
+    "last_success_time": "2026-12-17T01:58:26.017260"
   },
   {
     "Date": "7/23/2026",
@@ -3771,7 +3808,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.944200"
+    "last_success_time": "2026-12-17T01:58:26.083095"
   },
   {
     "Date": "7/22/2026",
@@ -3808,7 +3845,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:12.999793"
+    "last_success_time": "2026-12-17T01:58:26.152238"
   },
   {
     "Date": "7/21/2026",
@@ -3845,7 +3882,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.055790"
+    "last_success_time": "2026-12-17T01:58:26.215956"
   },
   {
     "Date": "7/20/2026",
@@ -3882,7 +3919,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.110636"
+    "last_success_time": "2026-12-17T01:58:26.279434"
   },
   {
     "Date": "7/17/2026",
@@ -3919,7 +3956,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.164897"
+    "last_success_time": "2026-12-17T01:58:26.348799"
   },
   {
     "Date": "7/16/2026",
@@ -3956,7 +3993,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.218890"
+    "last_success_time": "2026-12-17T01:58:26.413497"
   },
   {
     "Date": "7/15/2026",
@@ -3993,7 +4030,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.277853"
+    "last_success_time": "2026-12-17T01:58:26.476601"
   },
   {
     "Date": "7/14/2026",
@@ -4030,7 +4067,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.333145"
+    "last_success_time": "2026-12-17T01:58:26.539980"
   },
   {
     "Date": "7/13/2026",
@@ -4067,7 +4104,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.388967"
+    "last_success_time": "2026-12-17T01:58:26.603724"
   },
   {
     "Date": "7/10/2026",
@@ -4104,7 +4141,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.443943"
+    "last_success_time": "2026-12-17T01:58:26.664243"
   },
   {
     "Date": "7/9/2026",
@@ -4141,7 +4178,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.500025"
+    "last_success_time": "2026-12-17T01:58:26.744328"
   },
   {
     "Date": "7/8/2026",
@@ -4178,7 +4215,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.571130"
+    "last_success_time": "2026-12-17T01:58:26.806398"
   },
   {
     "Date": "7/7/2026",
@@ -4215,7 +4252,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.628311"
+    "last_success_time": "2026-12-17T01:58:26.871005"
   },
   {
     "Date": "7/6/2026",
@@ -4252,7 +4289,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.684261"
+    "last_success_time": "2026-12-17T01:58:26.935265"
   },
   {
     "Date": "7/2/2026",
@@ -4289,7 +4326,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.739670"
+    "last_success_time": "2026-12-17T01:58:27.000305"
   },
   {
     "Date": "7/1/2026",
@@ -4326,7 +4363,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.796269"
+    "last_success_time": "2026-12-17T01:58:27.067740"
   },
   {
     "Date": "6/30/2026",
@@ -4363,7 +4400,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.852792"
+    "last_success_time": "2026-12-17T01:58:27.132152"
   },
   {
     "Date": "6/29/2026",
@@ -4400,7 +4437,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.908758"
+    "last_success_time": "2026-12-17T01:58:27.215914"
   },
   {
     "Date": "6/26/2026",
@@ -4437,7 +4474,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:13.979637"
+    "last_success_time": "2026-12-17T01:58:27.281184"
   },
   {
     "Date": "6/25/2026",
@@ -4474,7 +4511,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.034329"
+    "last_success_time": "2026-12-17T01:58:27.347107"
   },
   {
     "Date": "6/24/2026",
@@ -4511,7 +4548,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.088253"
+    "last_success_time": "2026-12-17T01:58:27.412205"
   },
   {
     "Date": "6/23/2026",
@@ -4548,7 +4585,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.144401"
+    "last_success_time": "2026-12-17T01:58:27.477403"
   },
   {
     "Date": "6/22/2026",
@@ -4585,7 +4622,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.200639"
+    "last_success_time": "2026-12-17T01:58:27.546944"
   },
   {
     "Date": "6/18/2026",
@@ -4622,7 +4659,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.260148"
+    "last_success_time": "2026-12-17T01:58:27.614724"
   },
   {
     "Date": "6/17/2026",
@@ -4659,7 +4696,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.317923"
+    "last_success_time": "2026-12-17T01:58:27.683187"
   },
   {
     "Date": "6/16/2026",
@@ -4696,7 +4733,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.372919"
+    "last_success_time": "2026-12-17T01:58:27.751527"
   },
   {
     "Date": "6/15/2026",
@@ -4733,7 +4770,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.428441"
+    "last_success_time": "2026-12-17T01:58:27.817472"
   },
   {
     "Date": "6/12/2026",
@@ -4770,7 +4807,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.484427"
+    "last_success_time": "2026-12-17T01:58:27.885053"
   },
   {
     "Date": "6/11/2026",
@@ -4807,7 +4844,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.540228"
+    "last_success_time": "2026-12-17T01:58:27.957594"
   },
   {
     "Date": "6/10/2026",
@@ -4844,7 +4881,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.598545"
+    "last_success_time": "2026-12-17T01:58:28.020899"
   },
   {
     "Date": "6/9/2026",
@@ -4881,7 +4918,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.654023"
+    "last_success_time": "2026-12-17T01:58:28.086168"
   },
   {
     "Date": "6/8/2026",
@@ -4918,7 +4955,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.709905"
+    "last_success_time": "2026-12-17T01:58:28.152664"
   },
   {
     "Date": "6/5/2026",
@@ -4955,7 +4992,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.765210"
+    "last_success_time": "2026-12-17T01:58:28.217363"
   },
   {
     "Date": "6/4/2026",
@@ -4992,7 +5029,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.820800"
+    "last_success_time": "2026-12-17T01:58:28.281605"
   },
   {
     "Date": "6/3/2026",
@@ -5029,7 +5066,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.876295"
+    "last_success_time": "2026-12-17T01:58:28.354395"
   },
   {
     "Date": "6/2/2026",
@@ -5066,7 +5103,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.936280"
+    "last_success_time": "2026-12-17T01:58:28.416841"
   },
   {
     "Date": "6/1/2026",
@@ -5103,7 +5140,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:14.992357"
+    "last_success_time": "2026-12-17T01:58:28.480825"
   },
   {
     "Date": "5/29/2026",
@@ -5140,7 +5177,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.048584"
+    "last_success_time": "2026-12-17T01:58:28.546070"
   },
   {
     "Date": "5/28/2026",
@@ -5177,7 +5214,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.104378"
+    "last_success_time": "2026-12-17T01:58:28.614298"
   },
   {
     "Date": "5/27/2026",
@@ -5214,7 +5251,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.160181"
+    "last_success_time": "2026-12-17T01:58:28.679358"
   },
   {
     "Date": "5/26/2026",
@@ -5251,7 +5288,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.219729"
+    "last_success_time": "2026-12-17T01:58:28.741476"
   },
   {
     "Date": "5/22/2026",
@@ -5288,7 +5325,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.275666"
+    "last_success_time": "2026-12-17T01:58:28.802427"
   },
   {
     "Date": "5/21/2026",
@@ -5325,7 +5362,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.332144"
+    "last_success_time": "2026-12-17T01:58:28.861005"
   },
   {
     "Date": "5/20/2026",
@@ -5362,7 +5399,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.389151"
+    "last_success_time": "2026-12-17T01:58:28.923023"
   },
   {
     "Date": "5/19/2026",
@@ -5399,7 +5436,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.445371"
+    "last_success_time": "2026-12-17T01:58:28.981182"
   },
   {
     "Date": "5/18/2026",
@@ -5436,7 +5473,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.501728"
+    "last_success_time": "2026-12-17T01:58:29.048505"
   },
   {
     "Date": "5/15/2026",
@@ -5473,7 +5510,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.563340"
+    "last_success_time": "2026-12-17T01:58:29.107448"
   },
   {
     "Date": "5/14/2026",
@@ -5510,7 +5547,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.620117"
+    "last_success_time": "2026-12-17T01:58:29.166724"
   },
   {
     "Date": "5/13/2026",
@@ -5547,7 +5584,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.675622"
+    "last_success_time": "2026-12-17T01:58:29.223538"
   },
   {
     "Date": "5/12/2026",
@@ -5584,7 +5621,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.731700"
+    "last_success_time": "2026-12-17T01:58:29.280422"
   },
   {
     "Date": "5/11/2026",
@@ -5621,7 +5658,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.786620"
+    "last_success_time": "2026-12-17T01:58:29.336932"
   },
   {
     "Date": "5/8/2026",
@@ -5658,7 +5695,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.842421"
+    "last_success_time": "2026-12-17T01:58:29.398943"
   },
   {
     "Date": "5/7/2026",
@@ -5695,7 +5732,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.900223"
+    "last_success_time": "2026-12-17T01:58:29.455490"
   },
   {
     "Date": "5/6/2026",
@@ -5732,7 +5769,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:15.956802"
+    "last_success_time": "2026-12-17T01:58:29.531816"
   },
   {
     "Date": "5/5/2026",
@@ -5769,7 +5806,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.013200"
+    "last_success_time": "2026-12-17T01:58:29.590199"
   },
   {
     "Date": "5/4/2026",
@@ -5806,7 +5843,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.069776"
+    "last_success_time": "2026-12-17T01:58:29.651751"
   },
   {
     "Date": "5/1/2026",
@@ -5843,7 +5880,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.126400"
+    "last_success_time": "2026-12-17T01:58:29.712081"
   },
   {
     "Date": "4/30/2026",
@@ -5880,7 +5917,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.182643"
+    "last_success_time": "2026-12-17T01:58:29.774102"
   },
   {
     "Date": "4/29/2026",
@@ -5917,7 +5954,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.258965"
+    "last_success_time": "2026-12-17T01:58:29.834532"
   },
   {
     "Date": "4/28/2026",
@@ -5954,7 +5991,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.314784"
+    "last_success_time": "2026-12-17T01:58:29.891465"
   },
   {
     "Date": "4/27/2026",
@@ -5991,7 +6028,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.371990"
+    "last_success_time": "2026-12-17T01:58:29.953310"
   },
   {
     "Date": "4/24/2026",
@@ -6028,7 +6065,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.427724"
+    "last_success_time": "2026-12-17T01:58:30.011276"
   },
   {
     "Date": "4/23/2026",
@@ -6065,7 +6102,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.483573"
+    "last_success_time": "2026-12-17T01:58:30.071744"
   },
   {
     "Date": "4/22/2026",
@@ -6102,7 +6139,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.538742"
+    "last_success_time": "2026-12-17T01:58:30.129767"
   },
   {
     "Date": "4/21/2026",
@@ -6139,7 +6176,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.596132"
+    "last_success_time": "2026-12-17T01:58:30.189834"
   },
   {
     "Date": "4/20/2026",
@@ -6176,7 +6213,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.652227"
+    "last_success_time": "2026-12-17T01:58:30.248441"
   },
   {
     "Date": "4/17/2026",
@@ -6213,7 +6250,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.707177"
+    "last_success_time": "2026-12-17T01:58:30.312306"
   },
   {
     "Date": "4/16/2026",
@@ -6250,7 +6287,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.762481"
+    "last_success_time": "2026-12-17T01:58:30.371766"
   },
   {
     "Date": "4/15/2026",
@@ -6287,7 +6324,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.818138"
+    "last_success_time": "2026-12-17T01:58:30.429744"
   },
   {
     "Date": "4/14/2026",
@@ -6324,7 +6361,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.874033"
+    "last_success_time": "2026-12-17T01:58:30.487271"
   },
   {
     "Date": "4/13/2026",
@@ -6361,7 +6398,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.932574"
+    "last_success_time": "2026-12-17T01:58:30.548728"
   },
   {
     "Date": "4/10/2026",
@@ -6398,7 +6435,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:16.989147"
+    "last_success_time": "2026-12-17T01:58:30.612048"
   },
   {
     "Date": "4/9/2026",
@@ -6435,7 +6472,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.042394"
+    "last_success_time": "2026-12-17T01:58:30.670521"
   },
   {
     "Date": "4/8/2026",
@@ -6472,7 +6509,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.096477"
+    "last_success_time": "2026-12-17T01:58:30.728973"
   },
   {
     "Date": "4/7/2026",
@@ -6509,7 +6546,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.150367"
+    "last_success_time": "2026-12-17T01:58:30.788074"
   },
   {
     "Date": "4/6/2026",
@@ -6546,7 +6583,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.207737"
+    "last_success_time": "2026-12-17T01:58:30.847893"
   },
   {
     "Date": "4/2/2026",
@@ -6583,7 +6620,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.262141"
+    "last_success_time": "2026-12-17T01:58:30.906398"
   },
   {
     "Date": "4/1/2026",
@@ -6620,7 +6657,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.317076"
+    "last_success_time": "2026-12-17T01:58:30.970198"
   },
   {
     "Date": "3/31/2026",
@@ -6657,7 +6694,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.372357"
+    "last_success_time": "2026-12-17T01:58:31.028732"
   },
   {
     "Date": "3/30/2026",
@@ -6694,7 +6731,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.428034"
+    "last_success_time": "2026-12-17T01:58:31.087250"
   },
   {
     "Date": "3/27/2026",
@@ -6731,7 +6768,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.482008"
+    "last_success_time": "2026-12-17T01:58:31.144099"
   },
   {
     "Date": "3/26/2026",
@@ -6768,7 +6805,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.540997"
+    "last_success_time": "2026-12-17T01:58:31.202999"
   },
   {
     "Date": "3/25/2026",
@@ -6805,7 +6842,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.596452"
+    "last_success_time": "2026-12-17T01:58:31.262612"
   },
   {
     "Date": "3/24/2026",
@@ -6842,7 +6879,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.652092"
+    "last_success_time": "2026-12-17T01:58:31.325981"
   },
   {
     "Date": "3/23/2026",
@@ -6879,7 +6916,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.707885"
+    "last_success_time": "2026-12-17T01:58:31.384675"
   },
   {
     "Date": "3/20/2026",
@@ -6916,7 +6953,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.763403"
+    "last_success_time": "2026-12-17T01:58:31.444628"
   },
   {
     "Date": "3/19/2026",
@@ -6953,7 +6990,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.818209"
+    "last_success_time": "2026-12-17T01:58:31.501677"
   },
   {
     "Date": "3/18/2026",
@@ -6990,7 +7027,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.877819"
+    "last_success_time": "2026-12-17T01:58:31.560196"
   },
   {
     "Date": "3/17/2026",
@@ -7027,7 +7064,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.932261"
+    "last_success_time": "2026-12-17T01:58:31.617198"
   },
   {
     "Date": "3/16/2026",
@@ -7064,7 +7101,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:17.986374"
+    "last_success_time": "2026-12-17T01:58:31.680755"
   },
   {
     "Date": "3/13/2026",
@@ -7101,7 +7138,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.041217"
+    "last_success_time": "2026-12-17T01:58:31.737372"
   },
   {
     "Date": "3/12/2026",
@@ -7138,7 +7175,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.094310"
+    "last_success_time": "2026-12-17T01:58:31.794910"
   },
   {
     "Date": "3/11/2026",
@@ -7175,7 +7212,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.151545"
+    "last_success_time": "2026-12-17T01:58:31.852234"
   },
   {
     "Date": "3/10/2026",
@@ -7212,7 +7249,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.207619"
+    "last_success_time": "2026-12-17T01:58:31.909846"
   },
   {
     "Date": "3/9/2026",
@@ -7249,7 +7286,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.262970"
+    "last_success_time": "2026-12-17T01:58:31.971050"
   },
   {
     "Date": "3/6/2026",
@@ -7286,7 +7323,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.318566"
+    "last_success_time": "2026-12-17T01:58:32.030340"
   },
   {
     "Date": "3/5/2026",
@@ -7323,6 +7360,1893 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-16T09:42:18.373134"
+    "last_success_time": "2026-12-17T01:58:32.089236"
+  },
+  {
+    "Date": "3/4/2026",
+    "Number of stocks up 4% plus today": "381",
+    "Number of stocks down 4% plus today": "79",
+    "5 day ratio": "1.10",
+    "10 day  ratio": "1.13",
+    "Number of stocks up 25% plus in a quarter": "1262",
+    "Number of stocks down 25% + in a quarter": "1104",
+    "Number of stocks up 25% + in a month": "154",
+    "Number of stocks down 25% + in a month": "134",
+    "Number of stocks up 50% + in a month": "32",
+    "Number of stocks down 50% + in a month": "27",
+    "Number of stocks up 13% + in 34 days": "1670",
+    "Number of stocks down 13% + in 34 days": "1662",
+    "Worden Common stock universe": "6383",
+    "T2108": "46.76",
+    "S&P": "6,869.50",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.148002"
+  },
+  {
+    "Date": "3/3/2026",
+    "Number of stocks up 4% plus today": "137",
+    "Number of stocks down 4% plus today": "446",
+    "5 day ratio": "1.06",
+    "10 day  ratio": "1.09",
+    "Number of stocks up 25% plus in a quarter": "1166",
+    "Number of stocks down 25% + in a quarter": "1165",
+    "Number of stocks up 25% + in a month": "137",
+    "Number of stocks down 25% + in a month": "163",
+    "Number of stocks up 50% + in a month": "32",
+    "Number of stocks down 50% + in a month": "29",
+    "Number of stocks up 13% + in 34 days": "1511",
+    "Number of stocks down 13% + in 34 days": "1771",
+    "Worden Common stock universe": "6379",
+    "T2108": "45.21",
+    "S&P": "6,816.63",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.206100"
+  },
+  {
+    "Date": "3/2/2026",
+    "Number of stocks up 4% plus today": "355",
+    "Number of stocks down 4% plus today": "176",
+    "5 day ratio": "1.64",
+    "10 day  ratio": "1.22",
+    "Number of stocks up 25% plus in a quarter": "1300",
+    "Number of stocks down 25% + in a quarter": "1127",
+    "Number of stocks up 25% + in a month": "192",
+    "Number of stocks down 25% + in a month": "168",
+    "Number of stocks up 50% + in a month": "38",
+    "Number of stocks down 50% + in a month": "30",
+    "Number of stocks up 13% + in 34 days": "1737",
+    "Number of stocks down 13% + in 34 days": "1641",
+    "Worden Common stock universe": "6381",
+    "T2108": "49.48",
+    "S&P": "6,881.62",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.264350"
+  },
+  {
+    "Date": "2/27/2026",
+    "Number of stocks up 4% plus today": "201",
+    "Number of stocks down 4% plus today": "483",
+    "5 day ratio": "1.04",
+    "10 day  ratio": "1.22",
+    "Number of stocks up 25% plus in a quarter": "1310",
+    "Number of stocks down 25% + in a quarter": "1150",
+    "Number of stocks up 25% + in a month": "136",
+    "Number of stocks down 25% + in a month": "220",
+    "Number of stocks up 50% + in a month": "30",
+    "Number of stocks down 50% + in a month": "33",
+    "Number of stocks up 13% + in 34 days": "1690",
+    "Number of stocks down 13% + in 34 days": "1690",
+    "Worden Common stock universe": "6380",
+    "T2108": "48.89",
+    "S&P": "6,878.88",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.327426"
+  },
+  {
+    "Date": "2/26/2026",
+    "Number of stocks up 4% plus today": "414",
+    "Number of stocks down 4% plus today": "174",
+    "5 day ratio": "1.24",
+    "10 day  ratio": "1.09",
+    "Number of stocks up 25% plus in a quarter": "1400",
+    "Number of stocks down 25% + in a quarter": "1102",
+    "Number of stocks up 25% + in a month": "145",
+    "Number of stocks down 25% + in a month": "207",
+    "Number of stocks up 50% + in a month": "27",
+    "Number of stocks down 50% + in a month": "31",
+    "Number of stocks up 13% + in 34 days": "1871",
+    "Number of stocks down 13% + in 34 days": "1611",
+    "Worden Common stock universe": "6370",
+    "T2108": "54.38",
+    "S&P": "6,908.86",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.387119"
+  },
+  {
+    "Date": "2/25/2026",
+    "Number of stocks up 4% plus today": "404",
+    "Number of stocks down 4% plus today": "141",
+    "5 day ratio": "1.16",
+    "10 day  ratio": "0.92",
+    "Number of stocks up 25% plus in a quarter": "1463",
+    "Number of stocks down 25% + in a quarter": "1147",
+    "Number of stocks up 25% + in a month": "132",
+    "Number of stocks down 25% + in a month": "254",
+    "Number of stocks up 50% + in a month": "30",
+    "Number of stocks down 50% + in a month": "36",
+    "Number of stocks up 13% + in 34 days": "1801",
+    "Number of stocks down 13% + in 34 days": "1646",
+    "Worden Common stock universe": "6365",
+    "T2108": "52.27",
+    "S&P": "6,946.13",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.446208"
+  },
+  {
+    "Date": "2/24/2026",
+    "Number of stocks up 4% plus today": "383",
+    "Number of stocks down 4% plus today": "97",
+    "5 day ratio": "1.12",
+    "10 day  ratio": "0.83",
+    "Number of stocks up 25% plus in a quarter": "1394",
+    "Number of stocks down 25% + in a quarter": "1202",
+    "Number of stocks up 25% + in a month": "139",
+    "Number of stocks down 25% + in a month": "289",
+    "Number of stocks up 50% + in a month": "31",
+    "Number of stocks down 50% + in a month": "41",
+    "Number of stocks up 13% + in 34 days": "1687",
+    "Number of stocks down 13% + in 34 days": "1713",
+    "Worden Common stock universe": "6366",
+    "T2108": "51.11",
+    "S&P": "6,890.07",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.504653"
+  },
+  {
+    "Date": "2/23/2026",
+    "Number of stocks up 4% plus today": "142",
+    "Number of stocks down 4% plus today": "590",
+    "5 day ratio": "0.87",
+    "10 day  ratio": "0.79",
+    "Number of stocks up 25% plus in a quarter": "1325",
+    "Number of stocks down 25% + in a quarter": "1260",
+    "Number of stocks up 25% + in a month": "112",
+    "Number of stocks down 25% + in a month": "361",
+    "Number of stocks up 50% + in a month": "28",
+    "Number of stocks down 50% + in a month": "49",
+    "Number of stocks up 13% + in 34 days": "1552",
+    "Number of stocks down 13% + in 34 days": "1808",
+    "Worden Common stock universe": "6365",
+    "T2108": "50.38",
+    "S&P": "6,837.75",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.562261"
+  },
+  {
+    "Date": "2/20/2026",
+    "Number of stocks up 4% plus today": "189",
+    "Number of stocks down 4% plus today": "236",
+    "5 day ratio": "1.53",
+    "10 day  ratio": "1.17",
+    "Number of stocks up 25% plus in a quarter": "1463",
+    "Number of stocks down 25% + in a quarter": "1175",
+    "Number of stocks up 25% + in a month": "106",
+    "Number of stocks down 25% + in a month": "320",
+    "Number of stocks up 50% + in a month": "22",
+    "Number of stocks down 50% + in a month": "42",
+    "Number of stocks up 13% + in 34 days": "1805",
+    "Number of stocks down 13% + in 34 days": "1698",
+    "Worden Common stock universe": "6364",
+    "T2108": "56.25",
+    "S&P": "6,909.51",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.623285"
+  },
+  {
+    "Date": "2/19/2026",
+    "Number of stocks up 4% plus today": "288",
+    "Number of stocks down 4% plus today": "145",
+    "5 day ratio": "0.96",
+    "10 day  ratio": "0.93",
+    "Number of stocks up 25% plus in a quarter": "1450",
+    "Number of stocks down 25% + in a quarter": "1145",
+    "Number of stocks up 25% + in a month": "86",
+    "Number of stocks down 25% + in a month": "258",
+    "Number of stocks up 50% + in a month": "24",
+    "Number of stocks down 50% + in a month": "36",
+    "Number of stocks up 13% + in 34 days": "1832",
+    "Number of stocks down 13% + in 34 days": "1690",
+    "Worden Common stock universe": "6363",
+    "T2108": "55.61",
+    "S&P": "6,861.89",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.716349"
+  },
+  {
+    "Date": "2/18/2026",
+    "Number of stocks up 4% plus today": "319",
+    "Number of stocks down 4% plus today": "107",
+    "5 day ratio": "0.73",
+    "10 day  ratio": "0.83",
+    "Number of stocks up 25% plus in a quarter": "1442",
+    "Number of stocks down 25% + in a quarter": "1172",
+    "Number of stocks up 25% + in a month": "133",
+    "Number of stocks down 25% + in a month": "235",
+    "Number of stocks up 50% + in a month": "25",
+    "Number of stocks down 50% + in a month": "37",
+    "Number of stocks up 13% + in 34 days": "1775",
+    "Number of stocks down 13% + in 34 days": "1713",
+    "Worden Common stock universe": "6360",
+    "T2108": "57.22",
+    "S&P": "6,881.31",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.797366"
+  },
+  {
+    "Date": "2/17/2026",
+    "Number of stocks up 4% plus today": "220",
+    "Number of stocks down 4% plus today": "250",
+    "5 day ratio": "0.63",
+    "10 day  ratio": "0.73",
+    "Number of stocks up 25% plus in a quarter": "1408",
+    "Number of stocks down 25% + in a quarter": "1245",
+    "Number of stocks up 25% + in a month": "119",
+    "Number of stocks down 25% + in a month": "313",
+    "Number of stocks up 50% + in a month": "23",
+    "Number of stocks down 50% + in a month": "44",
+    "Number of stocks up 13% + in 34 days": "1739",
+    "Number of stocks down 13% + in 34 days": "1799",
+    "Worden Common stock universe": "6363",
+    "T2108": "55.91",
+    "S&P": "6,843.22",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.858026"
+  },
+  {
+    "Date": "2/13/2026",
+    "Number of stocks up 4% plus today": "288",
+    "Number of stocks down 4% plus today": "116",
+    "5 day ratio": "0.73",
+    "10 day  ratio": "0.76",
+    "Number of stocks up 25% plus in a quarter": "1430",
+    "Number of stocks down 25% + in a quarter": "1254",
+    "Number of stocks up 25% + in a month": "103",
+    "Number of stocks down 25% + in a month": "311",
+    "Number of stocks up 50% + in a month": "22",
+    "Number of stocks down 50% + in a month": "39",
+    "Number of stocks up 13% + in 34 days": "1738",
+    "Number of stocks down 13% + in 34 days": "1784",
+    "Worden Common stock universe": "6364",
+    "T2108": "55.47",
+    "S&P": "6,836.17",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.915968"
+  },
+  {
+    "Date": "2/12/2026",
+    "Number of stocks up 4% plus today": "121",
+    "Number of stocks down 4% plus today": "674",
+    "5 day ratio": "0.97",
+    "10 day  ratio": "0.66",
+    "Number of stocks up 25% plus in a quarter": "1361",
+    "Number of stocks down 25% + in a quarter": "1288",
+    "Number of stocks up 25% + in a month": "107",
+    "Number of stocks down 25% + in a month": "342",
+    "Number of stocks up 50% + in a month": "22",
+    "Number of stocks down 50% + in a month": "46",
+    "Number of stocks up 13% + in 34 days": "1580",
+    "Number of stocks down 13% + in 34 days": "1873",
+    "Worden Common stock universe": "6360",
+    "T2108": "53.85",
+    "S&P": "6,832.76",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:32.978259"
+  },
+  {
+    "Date": "2/11/2026",
+    "Number of stocks up 4% plus today": "227",
+    "Number of stocks down 4% plus today": "461",
+    "5 day ratio": "0.91",
+    "10 day  ratio": "0.73",
+    "Number of stocks up 25% plus in a quarter": "1513",
+    "Number of stocks down 25% + in a quarter": "1191",
+    "Number of stocks up 25% + in a month": "142",
+    "Number of stocks down 25% + in a month": "261",
+    "Number of stocks up 50% + in a month": "26",
+    "Number of stocks down 50% + in a month": "40",
+    "Number of stocks up 13% + in 34 days": "1780",
+    "Number of stocks down 13% + in 34 days": "1702",
+    "Worden Common stock universe": "6353",
+    "T2108": "58.25",
+    "S&P": "6,941.47",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.035219"
+  },
+  {
+    "Date": "2/10/2026",
+    "Number of stocks up 4% plus today": "214",
+    "Number of stocks down 4% plus today": "189",
+    "5 day ratio": "0.92",
+    "10 day  ratio": "0.75",
+    "Number of stocks up 25% plus in a quarter": "1518",
+    "Number of stocks down 25% + in a quarter": "1128",
+    "Number of stocks up 25% + in a month": "136",
+    "Number of stocks down 25% + in a month": "230",
+    "Number of stocks up 50% + in a month": "24",
+    "Number of stocks down 50% + in a month": "38",
+    "Number of stocks up 13% + in 34 days": "1885",
+    "Number of stocks down 13% + in 34 days": "1614",
+    "Worden Common stock universe": "6352",
+    "T2108": "61.58",
+    "S&P": "6,941.81",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.094405"
+  },
+  {
+    "Date": "2/9/2026",
+    "Number of stocks up 4% plus today": "296",
+    "Number of stocks down 4% plus today": "135",
+    "5 day ratio": "0.82",
+    "10 day  ratio": "0.76",
+    "Number of stocks up 25% plus in a quarter": "1548",
+    "Number of stocks down 25% + in a quarter": "1120",
+    "Number of stocks up 25% + in a month": "162",
+    "Number of stocks down 25% + in a month": "215",
+    "Number of stocks up 50% + in a month": "29",
+    "Number of stocks down 50% + in a month": "33",
+    "Number of stocks up 13% + in 34 days": "1896",
+    "Number of stocks down 13% + in 34 days": "1623",
+    "Worden Common stock universe": "6350",
+    "T2108": "59.96",
+    "S&P": "6,964.82",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.155500"
+  },
+  {
+    "Date": "2/6/2026",
+    "Number of stocks up 4% plus today": "638",
+    "Number of stocks down 4% plus today": "81",
+    "5 day ratio": "0.78",
+    "10 day  ratio": "0.69",
+    "Number of stocks up 25% plus in a quarter": "1511",
+    "Number of stocks down 25% + in a quarter": "1155",
+    "Number of stocks up 25% + in a month": "160",
+    "Number of stocks down 25% + in a month": "218",
+    "Number of stocks up 50% + in a month": "29",
+    "Number of stocks down 50% + in a month": "35",
+    "Number of stocks up 13% + in 34 days": "1826",
+    "Number of stocks down 13% + in 34 days": "1698",
+    "Worden Common stock universe": "6345",
+    "T2108": "59.91",
+    "S&P": "6,932.30",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.213817"
+  },
+  {
+    "Date": "2/5/2026",
+    "Number of stocks up 4% plus today": "98",
+    "Number of stocks down 4% plus today": "748",
+    "5 day ratio": "0.46",
+    "10 day  ratio": "0.55",
+    "Number of stocks up 25% plus in a quarter": "1278",
+    "Number of stocks down 25% + in a quarter": "1331",
+    "Number of stocks up 25% + in a month": "117",
+    "Number of stocks down 25% + in a month": "300",
+    "Number of stocks up 50% + in a month": "18",
+    "Number of stocks down 50% + in a month": "39",
+    "Number of stocks up 13% + in 34 days": "1423",
+    "Number of stocks down 13% + in 34 days": "1898",
+    "Worden Common stock universe": "6339",
+    "T2108": "53.47",
+    "S&P": "6,798.40",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "none",
+      "Number of stocks down 25% + in a quarter": "none",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.271447"
+  },
+  {
+    "Date": "2/4/2026",
+    "Number of stocks up 4% plus today": "279",
+    "Number of stocks down 4% plus today": "505",
+    "5 day ratio": "0.59",
+    "10 day  ratio": "0.77",
+    "Number of stocks up 25% plus in a quarter": "1426",
+    "Number of stocks down 25% + in a quarter": "1146",
+    "Number of stocks up 25% + in a month": "129",
+    "Number of stocks down 25% + in a month": "190",
+    "Number of stocks up 50% + in a month": "20",
+    "Number of stocks down 50% + in a month": "31",
+    "Number of stocks up 13% + in 34 days": "1598",
+    "Number of stocks down 13% + in 34 days": "1667",
+    "Worden Common stock universe": "6334",
+    "T2108": "57.83",
+    "S&P": "6,882.72",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "none",
+      "Number of stocks down 25% + in a month": "none",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.329079"
+  },
+  {
+    "Date": "2/3/2026",
+    "Number of stocks up 4% plus today": "326",
+    "Number of stocks down 4% plus today": "537",
+    "5 day ratio": "0.59",
+    "10 day  ratio": "0.96",
+    "Number of stocks up 25% plus in a quarter": "1448",
+    "Number of stocks down 25% + in a quarter": "1096",
+    "Number of stocks up 25% + in a month": "185",
+    "Number of stocks down 25% + in a month": "158",
+    "Number of stocks up 50% + in a month": "31",
+    "Number of stocks down 50% + in a month": "27",
+    "Number of stocks up 13% + in 34 days": "1562",
+    "Number of stocks down 13% + in 34 days": "1582",
+    "Worden Common stock universe": "6337",
+    "T2108": "55.88",
+    "S&P": "6,917.81",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.386082"
+  },
+  {
+    "Date": "2/2/2026",
+    "Number of stocks up 4% plus today": "274",
+    "Number of stocks down 4% plus today": "200",
+    "5 day ratio": "0.69",
+    "10 day  ratio": "0.96",
+    "Number of stocks up 25% plus in a quarter": "1414",
+    "Number of stocks down 25% + in a quarter": "1060",
+    "Number of stocks up 25% + in a month": "175",
+    "Number of stocks down 25% + in a month": "106",
+    "Number of stocks up 50% + in a month": "31",
+    "Number of stocks down 50% + in a month": "24",
+    "Number of stocks up 13% + in 34 days": "1476",
+    "Number of stocks down 13% + in 34 days": "1526",
+    "Worden Common stock universe": "6341",
+    "T2108": "55.42",
+    "S&P": "6,976.44",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.449329"
+  },
+  {
+    "Date": "1/30/2026",
+    "Number of stocks up 4% plus today": "152",
+    "Number of stocks down 4% plus today": "458",
+    "5 day ratio": "0.57",
+    "10 day  ratio": "0.94",
+    "Number of stocks up 25% plus in a quarter": "1325",
+    "Number of stocks down 25% + in a quarter": "1081",
+    "Number of stocks up 25% + in a month": "180",
+    "Number of stocks down 25% + in a month": "98",
+    "Number of stocks up 50% + in a month": "35",
+    "Number of stocks down 50% + in a month": "23",
+    "Number of stocks up 13% + in 34 days": "1359",
+    "Number of stocks down 13% + in 34 days": "1603",
+    "Worden Common stock universe": "6334",
+    "T2108": "55.37",
+    "S&P": "6,939.03",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.506595"
+  },
+  {
+    "Date": "1/29/2026",
+    "Number of stocks up 4% plus today": "211",
+    "Number of stocks down 4% plus today": "411",
+    "5 day ratio": "0.71",
+    "10 day  ratio": "1.10",
+    "Number of stocks up 25% plus in a quarter": "1449",
+    "Number of stocks down 25% + in a quarter": "1014",
+    "Number of stocks up 25% + in a month": "245",
+    "Number of stocks down 25% + in a month": "84",
+    "Number of stocks up 50% + in a month": "52",
+    "Number of stocks down 50% + in a month": "25",
+    "Number of stocks up 13% + in 34 days": "1493",
+    "Number of stocks down 13% + in 34 days": "1355",
+    "Worden Common stock universe": "6331",
+    "T2108": "58.00",
+    "S&P": "6,969.01",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.564204"
+  },
+  {
+    "Date": "1/28/2026",
+    "Number of stocks up 4% plus today": "174",
+    "Number of stocks down 4% plus today": "309",
+    "5 day ratio": "1.14",
+    "10 day  ratio": "1.27",
+    "Number of stocks up 25% plus in a quarter": "1434",
+    "Number of stocks down 25% + in a quarter": "975",
+    "Number of stocks up 25% + in a month": "240",
+    "Number of stocks down 25% + in a month": "80",
+    "Number of stocks up 50% + in a month": "59",
+    "Number of stocks down 50% + in a month": "20",
+    "Number of stocks up 13% + in 34 days": "1547",
+    "Number of stocks down 13% + in 34 days": "1275",
+    "Worden Common stock universe": "6327",
+    "T2108": "55.40",
+    "S&P": "6,978.03",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.621945"
+  },
+  {
+    "Date": "1/27/2026",
+    "Number of stocks up 4% plus today": "253",
+    "Number of stocks down 4% plus today": "166",
+    "5 day ratio": "1.77",
+    "10 day  ratio": "1.33",
+    "Number of stocks up 25% plus in a quarter": "1497",
+    "Number of stocks down 25% + in a quarter": "939",
+    "Number of stocks up 25% + in a month": "224",
+    "Number of stocks down 25% + in a month": "77",
+    "Number of stocks up 50% + in a month": "48",
+    "Number of stocks down 50% + in a month": "21",
+    "Number of stocks up 13% + in 34 days": "1659",
+    "Number of stocks down 13% + in 34 days": "1168",
+    "Worden Common stock universe": "6320",
+    "T2108": "59.34",
+    "S&P": "6,978.60",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.679504"
+  },
+  {
+    "Date": "1/26/2026",
+    "Number of stocks up 4% plus today": "159",
+    "Number of stocks down 4% plus today": "307",
+    "5 day ratio": "1.32",
+    "10 day  ratio": "1.37",
+    "Number of stocks up 25% plus in a quarter": "1489",
+    "Number of stocks down 25% + in a quarter": "944",
+    "Number of stocks up 25% + in a month": "159",
+    "Number of stocks down 25% + in a month": "78",
+    "Number of stocks up 50% + in a month": "35",
+    "Number of stocks down 50% + in a month": "20",
+    "Number of stocks up 13% + in 34 days": "1649",
+    "Number of stocks down 13% + in 34 days": "1178",
+    "Worden Common stock universe": "6312",
+    "T2108": "61.22",
+    "S&P": "6,950.23",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.737444"
+  },
+  {
+    "Date": "1/23/2026",
+    "Number of stocks up 4% plus today": "178",
+    "Number of stocks down 4% plus today": "189",
+    "5 day ratio": "1.51",
+    "10 day  ratio": "1.54",
+    "Number of stocks up 25% plus in a quarter": "1552",
+    "Number of stocks down 25% + in a quarter": "919",
+    "Number of stocks up 25% + in a month": "196",
+    "Number of stocks down 25% + in a month": "60",
+    "Number of stocks up 50% + in a month": "43",
+    "Number of stocks down 50% + in a month": "17",
+    "Number of stocks up 13% + in 34 days": "1731",
+    "Number of stocks down 13% + in 34 days": "1081",
+    "Worden Common stock universe": "6309",
+    "T2108": "61.48",
+    "S&P": "6,915.61",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "none",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.800321"
+  },
+  {
+    "Date": "1/22/2026",
+    "Number of stocks up 4% plus today": "438",
+    "Number of stocks down 4% plus today": "83",
+    "5 day ratio": "1.61",
+    "10 day  ratio": "1.68",
+    "Number of stocks up 25% plus in a quarter": "1659",
+    "Number of stocks down 25% + in a quarter": "890",
+    "Number of stocks up 25% + in a month": "215",
+    "Number of stocks down 25% + in a month": "61",
+    "Number of stocks up 50% + in a month": "44",
+    "Number of stocks down 50% + in a month": "22",
+    "Number of stocks up 13% + in 34 days": "1897",
+    "Number of stocks down 13% + in 34 days": "997",
+    "Worden Common stock universe": "6302",
+    "T2108": "64.89",
+    "S&P": "6,913.35",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.857820"
+  },
+  {
+    "Date": "1/21/2026",
+    "Number of stocks up 4% plus today": "536",
+    "Number of stocks down 4% plus today": "140",
+    "5 day ratio": "1.39",
+    "10 day  ratio": "1.55",
+    "Number of stocks up 25% plus in a quarter": "1587",
+    "Number of stocks down 25% + in a quarter": "958",
+    "Number of stocks up 25% + in a month": "222",
+    "Number of stocks down 25% + in a month": "69",
+    "Number of stocks up 50% + in a month": "53",
+    "Number of stocks down 50% + in a month": "21",
+    "Number of stocks up 13% + in 34 days": "1814",
+    "Number of stocks down 13% + in 34 days": "1101",
+    "Worden Common stock universe": "6300",
+    "T2108": "64.54",
+    "S&P": "6,875.62",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.916429"
+  },
+  {
+    "Date": "1/20/2026",
+    "Number of stocks up 4% plus today": "229",
+    "Number of stocks down 4% plus today": "447",
+    "5 day ratio": "1.03",
+    "10 day  ratio": "1.50",
+    "Number of stocks up 25% plus in a quarter": "1426",
+    "Number of stocks down 25% + in a quarter": "1001",
+    "Number of stocks up 25% + in a month": "223",
+    "Number of stocks down 25% + in a month": "74",
+    "Number of stocks up 50% + in a month": "61",
+    "Number of stocks down 50% + in a month": "21",
+    "Number of stocks up 13% + in 34 days": "1571",
+    "Number of stocks down 13% + in 34 days": "1183",
+    "Worden Common stock universe": "6301",
+    "T2108": "58.64",
+    "S&P": "6,796.86",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:33.973497"
+  },
+  {
+    "Date": "1/16/2026",
+    "Number of stocks up 4% plus today": "232",
+    "Number of stocks down 4% plus today": "211",
+    "5 day ratio": "1.43",
+    "10 day  ratio": "1.98",
+    "Number of stocks up 25% plus in a quarter": "1561",
+    "Number of stocks down 25% + in a quarter": "936",
+    "Number of stocks up 25% + in a month": "248",
+    "Number of stocks down 25% + in a month": "65",
+    "Number of stocks up 50% + in a month": "78",
+    "Number of stocks down 50% + in a month": "20",
+    "Number of stocks up 13% + in 34 days": "1778",
+    "Number of stocks down 13% + in 34 days": "1065",
+    "Worden Common stock universe": "6300",
+    "T2108": "65.27",
+    "S&P": "6,940.01",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.032390"
+  },
+  {
+    "Date": "1/15/2026",
+    "Number of stocks up 4% plus today": "288",
+    "Number of stocks down 4% plus today": "190",
+    "5 day ratio": "1.57",
+    "10 day  ratio": "2.12",
+    "Number of stocks up 25% plus in a quarter": "1598",
+    "Number of stocks down 25% + in a quarter": "922",
+    "Number of stocks up 25% + in a month": "213",
+    "Number of stocks down 25% + in a month": "60",
+    "Number of stocks up 50% + in a month": "55",
+    "Number of stocks down 50% + in a month": "18",
+    "Number of stocks up 13% + in 34 days": "1802",
+    "Number of stocks down 13% + in 34 days": "1016",
+    "Worden Common stock universe": "6297",
+    "T2108": "66.92",
+    "S&P": "6,944.47",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "green",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "none",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.090208"
+  },
+  {
+    "Date": "1/14/2026",
+    "Number of stocks up 4% plus today": "308",
+    "Number of stocks down 4% plus today": "155",
+    "5 day ratio": "1.76",
+    "10 day  ratio": "2.08",
+    "Number of stocks up 25% plus in a quarter": "1539",
+    "Number of stocks down 25% + in a quarter": "913",
+    "Number of stocks up 25% + in a month": "203",
+    "Number of stocks down 25% + in a month": "61",
+    "Number of stocks up 50% + in a month": "58",
+    "Number of stocks down 50% + in a month": "18",
+    "Number of stocks up 13% + in 34 days": "1763",
+    "Number of stocks down 13% + in 34 days": "964",
+    "Worden Common stock universe": "6297",
+    "T2108": "65.02",
+    "S&P": "6,926.60",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "green",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "none",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.153693"
+  },
+  {
+    "Date": "1/13/2026",
+    "Number of stocks up 4% plus today": "223",
+    "Number of stocks down 4% plus today": "245",
+    "5 day ratio": "1.73",
+    "10 day  ratio": "1.97",
+    "Number of stocks up 25% plus in a quarter": "1518",
+    "Number of stocks down 25% + in a quarter": "924",
+    "Number of stocks up 25% + in a month": "155",
+    "Number of stocks down 25% + in a month": "75",
+    "Number of stocks up 50% + in a month": "34",
+    "Number of stocks down 50% + in a month": "22",
+    "Number of stocks up 13% + in 34 days": "1792",
+    "Number of stocks down 13% + in 34 days": "972",
+    "Worden Common stock universe": "6294",
+    "T2108": "62.21",
+    "S&P": "6,963.74",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.211801"
+  },
+  {
+    "Date": "1/12/2026",
+    "Number of stocks up 4% plus today": "354",
+    "Number of stocks down 4% plus today": "180",
+    "5 day ratio": "2.22",
+    "10 day  ratio": "1.75",
+    "Number of stocks up 25% plus in a quarter": "1514",
+    "Number of stocks down 25% + in a quarter": "924",
+    "Number of stocks up 25% + in a month": "133",
+    "Number of stocks down 25% + in a month": "84",
+    "Number of stocks up 50% + in a month": "28",
+    "Number of stocks down 50% + in a month": "24",
+    "Number of stocks up 13% + in 34 days": "1883",
+    "Number of stocks down 13% + in 34 days": "934",
+    "Worden Common stock universe": "6293",
+    "T2108": "61.83",
+    "S&P": "6,977.27",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.268745"
+  },
+  {
+    "Date": "1/9/2026",
+    "Number of stocks up 4% plus today": "296",
+    "Number of stocks down 4% plus today": "166",
+    "5 day ratio": "2.65",
+    "10 day  ratio": "1.59",
+    "Number of stocks up 25% plus in a quarter": "1465",
+    "Number of stocks down 25% + in a quarter": "944",
+    "Number of stocks up 25% + in a month": "135",
+    "Number of stocks down 25% + in a month": "101",
+    "Number of stocks up 50% + in a month": "27",
+    "Number of stocks down 50% + in a month": "26",
+    "Number of stocks up 13% + in 34 days": "2063",
+    "Number of stocks down 13% + in 34 days": "948",
+    "Worden Common stock universe": "6294",
+    "T2108": "61.96",
+    "S&P": "6,966.28",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.325565"
+  },
+  {
+    "Date": "1/8/2026",
+    "Number of stocks up 4% plus today": "430",
+    "Number of stocks down 4% plus today": "170",
+    "5 day ratio": "2.74",
+    "10 day  ratio": "1.58",
+    "Number of stocks up 25% plus in a quarter": "1428",
+    "Number of stocks down 25% + in a quarter": "947",
+    "Number of stocks up 25% + in a month": "115",
+    "Number of stocks down 25% + in a month": "90",
+    "Number of stocks up 50% + in a month": "24",
+    "Number of stocks down 50% + in a month": "25",
+    "Number of stocks up 13% + in 34 days": "2065",
+    "Number of stocks down 13% + in 34 days": "972",
+    "Worden Common stock universe": "6290",
+    "T2108": "60.77",
+    "S&P": "6,921.46",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.383416"
+  },
+  {
+    "Date": "1/7/2026",
+    "Number of stocks up 4% plus today": "309",
+    "Number of stocks down 4% plus today": "170",
+    "5 day ratio": "2.46",
+    "10 day  ratio": "1.37",
+    "Number of stocks up 25% plus in a quarter": "1330",
+    "Number of stocks down 25% + in a quarter": "983",
+    "Number of stocks up 25% + in a month": "113",
+    "Number of stocks down 25% + in a month": "81",
+    "Number of stocks up 50% + in a month": "24",
+    "Number of stocks down 50% + in a month": "26",
+    "Number of stocks up 13% + in 34 days": "1930",
+    "Number of stocks down 13% + in 34 days": "996",
+    "Worden Common stock universe": "6290",
+    "T2108": "53.59",
+    "S&P": "6,920.93",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.441434"
+  },
+  {
+    "Date": "1/6/2026",
+    "Number of stocks up 4% plus today": "439",
+    "Number of stocks down 4% plus today": "137",
+    "5 day ratio": "2.24",
+    "10 day  ratio": "1.37",
+    "Number of stocks up 25% plus in a quarter": "1366",
+    "Number of stocks down 25% + in a quarter": "997",
+    "Number of stocks up 25% + in a month": "109",
+    "Number of stocks down 25% + in a month": "85",
+    "Number of stocks up 50% + in a month": "27",
+    "Number of stocks down 50% + in a month": "23",
+    "Number of stocks up 13% + in 34 days": "2011",
+    "Number of stocks down 13% + in 34 days": "1013",
+    "Worden Common stock universe": "6290",
+    "T2108": "57.35",
+    "S&P": "6,944.82",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.504109"
+  },
+  {
+    "Date": "1/5/2026",
+    "Number of stocks up 4% plus today": "659",
+    "Number of stocks down 4% plus today": "163",
+    "5 day ratio": "1.38",
+    "10 day  ratio": "1.32",
+    "Number of stocks up 25% plus in a quarter": "1264",
+    "Number of stocks down 25% + in a quarter": "1027",
+    "Number of stocks up 25% + in a month": "96",
+    "Number of stocks down 25% + in a month": "86",
+    "Number of stocks up 50% + in a month": "25",
+    "Number of stocks down 50% + in a month": "25",
+    "Number of stocks up 13% + in 34 days": "1887",
+    "Number of stocks down 13% + in 34 days": "1099",
+    "Worden Common stock universe": "6289",
+    "T2108": "54.78",
+    "S&P": "6,902.05",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.561510"
+  },
+  {
+    "Date": "1/2/2026",
+    "Number of stocks up 4% plus today": "432",
+    "Number of stocks down 4% plus today": "188",
+    "5 day ratio": "0.82",
+    "10 day  ratio": "1.09",
+    "Number of stocks up 25% plus in a quarter": "1093",
+    "Number of stocks down 25% + in a quarter": "1076",
+    "Number of stocks up 25% + in a month": "99",
+    "Number of stocks down 25% + in a month": "86",
+    "Number of stocks up 50% + in a month": "26",
+    "Number of stocks down 50% + in a month": "25",
+    "Number of stocks up 13% + in 34 days": "1603",
+    "Number of stocks down 13% + in 34 days": "1192",
+    "Worden Common stock universe": "6291",
+    "T2108": "50.24",
+    "S&P": "6,858.47",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.619079"
+  },
+  {
+    "Date": "12/31/2025",
+    "Number of stocks up 4% plus today": "133",
+    "Number of stocks down 4% plus today": "145",
+    "5 day ratio": "0.57",
+    "10 day  ratio": "0.94",
+    "Number of stocks up 25% plus in a quarter": "1010",
+    "Number of stocks down 25% + in a quarter": "1091",
+    "Number of stocks up 25% + in a month": "109",
+    "Number of stocks down 25% + in a month": "84",
+    "Number of stocks up 50% + in a month": "28",
+    "Number of stocks down 50% + in a month": "27",
+    "Number of stocks up 13% + in 34 days": "1440",
+    "Number of stocks down 13% + in 34 days": "1276",
+    "Worden Common stock universe": "6294",
+    "T2108": "46.27",
+    "S&P": "6,845.50",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "none",
+      "Number of stocks down 25% + in a quarter": "none",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.680684"
+  },
+  {
+    "Date": "12/30/2025",
+    "Number of stocks up 4% plus today": "121",
+    "Number of stocks down 4% plus today": "164",
+    "5 day ratio": "0.51",
+    "10 day  ratio": "0.95",
+    "Number of stocks up 25% plus in a quarter": "1039",
+    "Number of stocks down 25% + in a quarter": "1086",
+    "Number of stocks up 25% + in a month": "119",
+    "Number of stocks down 25% + in a month": "88",
+    "Number of stocks up 50% + in a month": "31",
+    "Number of stocks down 50% + in a month": "28",
+    "Number of stocks up 13% + in 34 days": "1521",
+    "Number of stocks down 13% + in 34 days": "1261",
+    "Worden Common stock universe": "6293",
+    "T2108": "51.55",
+    "S&P": "6,896.24",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "none",
+      "Number of stocks down 25% + in a quarter": "none",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.737688"
+  },
+  {
+    "Date": "12/29/2025",
+    "Number of stocks up 4% plus today": "109",
+    "Number of stocks down 4% plus today": "391",
+    "5 day ratio": "0.63",
+    "10 day  ratio": "0.97",
+    "Number of stocks up 25% plus in a quarter": "1076",
+    "Number of stocks down 25% + in a quarter": "1069",
+    "Number of stocks up 25% + in a month": "108",
+    "Number of stocks down 25% + in a month": "100",
+    "Number of stocks up 50% + in a month": "29",
+    "Number of stocks down 50% + in a month": "25",
+    "Number of stocks up 13% + in 34 days": "1607",
+    "Number of stocks down 13% + in 34 days": "1224",
+    "Worden Common stock universe": "6292",
+    "T2108": "52.57",
+    "S&P": "6,905.74",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.799419"
+  },
+  {
+    "Date": "12/26/2025",
+    "Number of stocks up 4% plus today": "109",
+    "Number of stocks down 4% plus today": "219",
+    "5 day ratio": "1.24",
+    "10 day  ratio": "1.29",
+    "Number of stocks up 25% plus in a quarter": "1162",
+    "Number of stocks down 25% + in a quarter": "1035",
+    "Number of stocks up 25% + in a month": "131",
+    "Number of stocks down 25% + in a month": "82",
+    "Number of stocks up 50% + in a month": "25",
+    "Number of stocks down 50% + in a month": "24",
+    "Number of stocks up 13% + in 34 days": "1749",
+    "Number of stocks down 13% + in 34 days": "1162",
+    "Worden Common stock universe": "6292",
+    "T2108": "52.71",
+    "S&P": "6,929.94",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.856564"
+  },
+  {
+    "Date": "12/24/2025",
+    "Number of stocks up 4% plus today": "78",
+    "Number of stocks down 4% plus today": "38",
+    "5 day ratio": "1.56",
+    "10 day  ratio": "1.56",
+    "Number of stocks up 25% plus in a quarter": "1181",
+    "Number of stocks down 25% + in a quarter": "1027",
+    "Number of stocks up 25% + in a month": "158",
+    "Number of stocks down 25% + in a month": "74",
+    "Number of stocks up 50% + in a month": "37",
+    "Number of stocks down 50% + in a month": "22",
+    "Number of stocks up 13% + in 34 days": "1830",
+    "Number of stocks down 13% + in 34 days": "1128",
+    "Worden Common stock universe": "6292",
+    "T2108": "52.38",
+    "S&P": "6,932.05",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.914532"
+  },
+  {
+    "Date": "12/23/2025",
+    "Number of stocks up 4% plus today": "100",
+    "Number of stocks down 4% plus today": "199",
+    "5 day ratio": "1.53",
+    "10 day  ratio": "1.53",
+    "Number of stocks up 25% plus in a quarter": "1143",
+    "Number of stocks down 25% + in a quarter": "1061",
+    "Number of stocks up 25% + in a month": "199",
+    "Number of stocks down 25% + in a month": "70",
+    "Number of stocks up 50% + in a month": "35",
+    "Number of stocks down 50% + in a month": "19",
+    "Number of stocks up 13% + in 34 days": "1804",
+    "Number of stocks down 13% + in 34 days": "1246",
+    "Worden Common stock universe": "6296",
+    "T2108": "50.36",
+    "S&P": "6,909.79",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "none",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "none",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:34.970813"
+  },
+  {
+    "Date": "12/22/2025",
+    "Number of stocks up 4% plus today": "186",
+    "Number of stocks down 4% plus today": "84",
+    "5 day ratio": "2.03",
+    "10 day  ratio": "2.03",
+    "Number of stocks up 25% plus in a quarter": "1211",
+    "Number of stocks down 25% + in a quarter": "1049",
+    "Number of stocks up 25% + in a month": "256",
+    "Number of stocks down 25% + in a month": "60",
+    "Number of stocks up 50% + in a month": "55",
+    "Number of stocks down 50% + in a month": "14",
+    "Number of stocks up 13% + in 34 days": "1957",
+    "Number of stocks down 13% + in 34 days": "1209",
+    "Worden Common stock universe": "6298",
+    "T2108": "51.78",
+    "S&P": "6,878.49",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "green",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "none",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:35.027460"
+  },
+  {
+    "Date": "12/19/2025",
+    "Number of stocks up 4% plus today": "412",
+    "Number of stocks down 4% plus today": "175",
+    "5 day ratio": "1.98",
+    "10 day  ratio": "1.98",
+    "Number of stocks up 25% plus in a quarter": "1144",
+    "Number of stocks down 25% + in a quarter": "1086",
+    "Number of stocks up 25% + in a month": "298",
+    "Number of stocks down 25% + in a month": "52",
+    "Number of stocks up 50% + in a month": "57",
+    "Number of stocks down 50% + in a month": "16",
+    "Number of stocks up 13% + in 34 days": "1899",
+    "Number of stocks down 13% + in 34 days": "1329",
+    "Worden Common stock universe": "6297",
+    "T2108": "49.67",
+    "S&P": "6,834.50",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "none",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "green",
+      "Number of stocks down 25% + in a quarter": "green",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "none",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:35.084408"
+  },
+  {
+    "Date": "12/18/2025",
+    "Number of stocks up 4% plus today": "227",
+    "Number of stocks down 4% plus today": "148",
+    "5 day ratio": "1.53",
+    "10 day  ratio": "1.53",
+    "Number of stocks up 25% plus in a quarter": "1112",
+    "Number of stocks down 25% + in a quarter": "1125",
+    "Number of stocks up 25% + in a month": "235",
+    "Number of stocks down 25% + in a month": "70",
+    "Number of stocks up 50% + in a month": "37",
+    "Number of stocks down 50% + in a month": "21",
+    "Number of stocks up 13% + in 34 days": "1863",
+    "Number of stocks down 13% + in 34 days": "1402",
+    "Worden Common stock universe": "6297",
+    "T2108": "50.29",
+    "S&P": "6,774.76",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "none",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "none",
+      "Number of stocks down 25% + in a quarter": "none",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "green",
+      "Number of stocks down 13% + in 34 days": "green",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-17T01:58:35.148819"
   }
 ]
