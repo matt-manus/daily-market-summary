@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_hkt": "2026-12-19 08:57",
-    "generated_et": "2026-12-18 19:57",
-    "date": "2026-12-18",
+    "generated_hkt": "2026-12-20 08:14",
+    "generated_et": "2026-12-19 19:14",
+    "date": "2026-12-19",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-12-19 09:00:09 HKT"
+    "last_updated_hkt": "2026-12-20 08:17:15 HKT"
   },
   "macro": {
     "VIX": {
@@ -15,9 +15,9 @@
       "change_1d_pct": -14.67
     },
     "DXY": {
-      "price": 106.441,
-      "change_1d": 0.391,
-      "change_1d_pct": 0.37
+      "price": 106.29,
+      "change_1d": 0.24,
+      "change_1d_pct": 0.23
     },
     "TNX_10Y": {
       "price": 4.979,
@@ -25,32 +25,32 @@
       "change_1d_pct": 0.16
     },
     "GOLD": {
-      "price": 3675.1001,
-      "change_1d": -59.5,
-      "change_1d_pct": -1.59
+      "price": 3677.8999,
+      "change_1d": -56.7002,
+      "change_1d_pct": -1.52
     },
     "OIL_WTI": {
-      "price": 81.05,
-      "change_1d": -0.46,
-      "change_1d_pct": -0.56
+      "price": 81.25,
+      "change_1d": -0.26,
+      "change_1d_pct": -0.32
     },
     "BTC": {
-      "price": 46146.5703,
-      "change_1d": 1374.0351,
-      "change_1d_pct": 3.07
+      "price": 46899.7891,
+      "change_1d": 1196.961,
+      "change_1d_pct": 2.62
     }
   },
   "indices": {
     "SPY": {
       "price": 727.39,
-      "change_1d_pct": 1.15,
-      "rsi14": 51.4787,
-      "ma20": 718.0855,
-      "ma50": 741.9984,
-      "ma200": 733.921,
-      "vs_ma20_pct": 1.3,
-      "vs_ma50_pct": -1.97,
-      "vs_ma200_pct": -0.89,
+      "change_1d_pct": 1.48,
+      "rsi14": 52.3956,
+      "ma20": 715.8701,
+      "ma50": 739.6344,
+      "ma200": 731.5478,
+      "vs_ma20_pct": 1.61,
+      "vs_ma50_pct": -1.66,
+      "vs_ma200_pct": -0.57,
       "vs20ma": "Green",
       "status": "MIXED",
       "ad_ratio": "-",
@@ -79,23 +79,23 @@
     },
     "DIA": {
       "price": 495.34,
-      "change_1d_pct": 1.04,
-      "rsi14": 46.2109,
-      "ma20": 498.159,
-      "ma50": 510.182,
-      "ma200": 505.8361,
-      "vs_ma20_pct": -0.57,
-      "vs_ma50_pct": -2.91,
-      "vs_ma200_pct": -2.08,
+      "change_1d_pct": 1.28,
+      "rsi14": 47.0598,
+      "ma20": 497.0601,
+      "ma50": 509.0207,
+      "ma200": 504.6676,
+      "vs_ma20_pct": -0.35,
+      "vs_ma50_pct": -2.69,
+      "vs_ma200_pct": -1.85,
       "vs20ma": "Red",
       "status": "BELOW ALL",
-      "ad_ratio": 9.0,
+      "ad_ratio": 5.0,
       "ad_detail": {
-        "advances": 27,
-        "declines": 3,
+        "advances": 25,
+        "declines": 5,
         "unchanged": 0,
         "total": 30,
-        "ad_ratio": 9.0,
+        "ad_ratio": 5.0,
         "source": "yfinance (DJI 30 components)"
       }
     },
@@ -411,10 +411,10 @@
     {
       "symbol": "ROKT",
       "name": "Space Exploration",
-      "price": 101.058,
-      "change_1d_pct": 3.19,
-      "rsi14": 55.1702,
-      "ma20": 97.7939,
+      "price": 101.06,
+      "change_1d_pct": 3.2,
+      "rsi14": 55.174,
+      "ma20": 97.794,
       "ma50": 99.6232,
       "ma200": 108.9684,
       "vs_ma20_pct": 3.34,
@@ -732,6 +732,25 @@
       "change_ytd_pct": "-"
     },
     {
+      "symbol": "TLT",
+      "name": "20+ Year Treasury Bond",
+      "price": 80.34,
+      "change_1d_pct": 0.11,
+      "rsi14": 48.3919,
+      "ma20": 80.7084,
+      "ma50": 80.0826,
+      "ma200": 81.4926,
+      "vs_ma20_pct": -0.46,
+      "vs_ma50_pct": 0.32,
+      "vs_ma200_pct": -1.41,
+      "vs20ma": "Red",
+      "status": "MIXED",
+      "change_1w_pct": "-",
+      "change_1m_pct": "-",
+      "change_3m_pct": "-",
+      "change_ytd_pct": "-"
+    },
+    {
       "symbol": "BLOK",
       "name": "Blockchain",
       "price": 45.12,
@@ -821,25 +840,6 @@
       "vs_ma200_pct": -16.29,
       "vs20ma": "Green",
       "status": "MIXED",
-      "change_1w_pct": "-",
-      "change_1m_pct": "-",
-      "change_3m_pct": "-",
-      "change_ytd_pct": "-"
-    },
-    {
-      "symbol": "TLT",
-      "name": "20+ Year Treasury Bond",
-      "price": 80.34,
-      "change_1d_pct": -0.3,
-      "rsi14": 45.9101,
-      "ma20": 81.0199,
-      "ma50": 80.4014,
-      "ma200": 81.822,
-      "vs_ma20_pct": -0.84,
-      "vs_ma50_pct": -0.08,
-      "vs_ma200_pct": -1.81,
-      "vs20ma": "Red",
-      "status": "BELOW ALL",
       "change_1w_pct": "-",
       "change_1m_pct": "-",
       "change_3m_pct": "-",
@@ -1267,11 +1267,11 @@
         "source": "Finviz (parse failed)"
       },
       "DIA": {
-        "advances": 27,
-        "declines": 3,
+        "advances": 25,
+        "declines": 5,
         "unchanged": 0,
         "total": 30,
-        "ad_ratio": 9.0,
+        "ad_ratio": 5.0,
         "source": "yfinance (DJI 30 components)"
       }
     },
@@ -1284,14 +1284,14 @@
   },
   "stockbee_mm": {
     "source": "Stockbee Market Monitor (dynamic via stockbee_mm.json)",
-    "latest_date": "12/17/2026",
-    "t2108": 25.86,
-    "up_4_plus": 739,
-    "down_4_plus": 83,
+    "latest_date": "12/18/2026",
+    "t2108": 29.86,
+    "up_4_plus": 514,
+    "down_4_plus": 227,
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-12-19 09:00:09 HKT",
+  "last_updated_hkt": "2026-12-20 08:17:15 HKT",
   "thematic": [
     {
       "symbol": "CIBR",
@@ -1393,7 +1393,7 @@
     },
     {
       "symbol": "ROKT",
-      "price": 101.058,
+      "price": 101.06,
       "vs_20ma": 3.34,
       "vs_50ma": 1.44,
       "vs_200ma": -7.26
@@ -1511,6 +1511,13 @@
       "vs_200ma": -1.73
     },
     {
+      "symbol": "TLT",
+      "price": 80.34,
+      "vs_20ma": -0.46,
+      "vs_50ma": 0.32,
+      "vs_200ma": -1.41
+    },
+    {
       "symbol": "BLOK",
       "price": 45.12,
       "vs_20ma": 2.24,
@@ -1544,13 +1551,6 @@
       "vs_20ma": 0.9,
       "vs_50ma": -4.31,
       "vs_200ma": -16.29
-    },
-    {
-      "symbol": "TLT",
-      "price": 80.34,
-      "vs_20ma": -0.84,
-      "vs_50ma": -0.08,
-      "vs_200ma": -1.81
     },
     {
       "symbol": "XLF",
@@ -1716,7 +1716,7 @@
     },
     {
       "symbol": "ROKT",
-      "price": 101.058,
+      "price": 101.06,
       "vs_20ma": 3.34,
       "vs_50ma": 1.44,
       "vs_200ma": -7.26,
