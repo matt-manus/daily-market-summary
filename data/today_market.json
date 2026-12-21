@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_hkt": "2026-12-20 08:14",
-    "generated_et": "2026-12-19 19:14",
-    "date": "2026-12-19",
+    "generated_hkt": "2026-12-21 08:49",
+    "generated_et": "2026-12-20 19:49",
+    "date": "2026-12-20",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-12-20 08:17:15 HKT"
+    "last_updated_hkt": "2026-12-21 08:50:21 HKT"
   },
   "macro": {
     "VIX": {
@@ -15,9 +15,9 @@
       "change_1d_pct": -14.67
     },
     "DXY": {
-      "price": 106.29,
-      "change_1d": 0.24,
-      "change_1d_pct": 0.23
+      "price": 106.27,
+      "change_1d": -0.02,
+      "change_1d_pct": -0.02
     },
     "TNX_10Y": {
       "price": 4.979,
@@ -25,19 +25,19 @@
       "change_1d_pct": 0.16
     },
     "GOLD": {
-      "price": 3677.8999,
-      "change_1d": -56.7002,
-      "change_1d_pct": -1.52
+      "price": 3704.8999,
+      "change_1d": 27.0,
+      "change_1d_pct": 0.73
     },
     "OIL_WTI": {
-      "price": 81.25,
-      "change_1d": -0.26,
-      "change_1d_pct": -0.32
+      "price": 81.1,
+      "change_1d": -0.15,
+      "change_1d_pct": -0.18
     },
     "BTC": {
-      "price": 46899.7891,
-      "change_1d": 1196.961,
-      "change_1d_pct": 2.62
+      "price": 46067.0703,
+      "change_1d": -979.7695,
+      "change_1d_pct": -2.08
     }
   },
   "indices": {
@@ -53,10 +53,14 @@
       "vs_ma200_pct": -0.57,
       "vs20ma": "Green",
       "status": "MIXED",
-      "ad_ratio": "-",
+      "ad_ratio": 4.186,
       "ad_detail": {
-        "ad_ratio": "-",
-        "source": "Finviz (parse failed)"
+        "advances": 406,
+        "declines": 97,
+        "unchanged": 0,
+        "total": 503,
+        "ad_ratio": 4.186,
+        "source": "Finviz screener (S&P 500)"
       }
     },
     "QQQ": {
@@ -71,10 +75,14 @@
       "vs_ma200_pct": -1.23,
       "vs20ma": "Green",
       "status": "MIXED",
-      "ad_ratio": "-",
+      "ad_ratio": 4.941,
       "ad_detail": {
-        "ad_ratio": "-",
-        "source": "Finviz (parse failed)"
+        "advances": 84,
+        "declines": 17,
+        "unchanged": 0,
+        "total": 101,
+        "ad_ratio": 4.941,
+        "source": "Finviz screener (NASDAQ 100)"
       }
     },
     "DIA": {
@@ -111,10 +119,14 @@
       "vs_ma200_pct": -4.12,
       "vs20ma": "Red",
       "status": "BELOW ALL",
-      "ad_ratio": "-",
+      "ad_ratio": 1.362,
       "ad_detail": {
-        "ad_ratio": "-",
-        "source": "Finviz (parse failed)"
+        "advances": 1128,
+        "declines": 828,
+        "unchanged": 28,
+        "total": 1984,
+        "ad_ratio": 1.362,
+        "source": "Finviz screener (Russell 2000)"
       }
     }
   },
@@ -1210,22 +1222,22 @@
   "industry": [],
   "breadth": {
     "sp500": {
-      "total": "-",
-      "above_20ma": "-",
-      "above_50ma": "-",
-      "above_200ma": "-",
-      "pct_above_20ma": "-",
-      "pct_above_50ma": "-",
-      "pct_above_200ma": "-"
+      "total": 503,
+      "above_20ma": 211,
+      "above_50ma": 212,
+      "above_200ma": 252,
+      "pct_above_20ma": 41.9,
+      "pct_above_50ma": 42.1,
+      "pct_above_200ma": 50.1
     },
     "nasdaq100": {
-      "total": "-",
-      "above_20ma": "-",
-      "above_50ma": "-",
-      "above_200ma": "-",
-      "pct_above_20ma": "-",
-      "pct_above_50ma": "-",
-      "pct_above_200ma": "-",
+      "total": 101,
+      "above_20ma": 65,
+      "above_50ma": 49,
+      "above_200ma": 50,
+      "pct_above_20ma": 64.4,
+      "pct_above_50ma": 48.5,
+      "pct_above_200ma": 49.5,
       "source": "Finviz idx_ndx (NASDAQ 100 constituents)"
     },
     "dji30": {
@@ -1239,32 +1251,44 @@
       "source": "yfinance DJI-30 components"
     },
     "russell2000": {
-      "total": "-",
-      "above_20ma": "-",
-      "above_50ma": "-",
-      "above_200ma": "-",
-      "pct_above_20ma": "-",
-      "pct_above_50ma": "-",
-      "pct_above_200ma": "-"
+      "total": 1984,
+      "above_20ma": 878,
+      "above_50ma": 686,
+      "above_200ma": 658,
+      "pct_above_20ma": 44.3,
+      "pct_above_50ma": 34.6,
+      "pct_above_200ma": 33.2
     },
     "source": "Finviz Screener v4.1 (with retry)",
     "market_wide_advance_decline": {
       "NYSE": "-",
       "NASDAQ": "-",
-      "source": "Barchart (failed: XSRF-TOKEN not found in cookies)"
+      "source": "Barchart (failed: 403 Client Error: Forbidden for url: https://www.barchart.com/stocks/momentum)"
     },
     "index_ad_ratios": {
       "SPY": {
-        "ad_ratio": "-",
-        "source": "Finviz (parse failed)"
+        "advances": 406,
+        "declines": 97,
+        "unchanged": 0,
+        "total": 503,
+        "ad_ratio": 4.186,
+        "source": "Finviz screener (S&P 500)"
       },
       "QQQ": {
-        "ad_ratio": "-",
-        "source": "Finviz (parse failed)"
+        "advances": 84,
+        "declines": 17,
+        "unchanged": 0,
+        "total": 101,
+        "ad_ratio": 4.941,
+        "source": "Finviz screener (NASDAQ 100)"
       },
       "IWM": {
-        "ad_ratio": "-",
-        "source": "Finviz (parse failed)"
+        "advances": 1128,
+        "declines": 828,
+        "unchanged": 28,
+        "total": 1984,
+        "ad_ratio": 1.362,
+        "source": "Finviz screener (Russell 2000)"
       },
       "DIA": {
         "advances": 25,
@@ -1285,13 +1309,13 @@
   "stockbee_mm": {
     "source": "Stockbee Market Monitor (dynamic via stockbee_mm.json)",
     "latest_date": "12/18/2026",
-    "t2108": 29.86,
-    "up_4_plus": 514,
-    "down_4_plus": 227,
+    "t2108": 30.61,
+    "up_4_plus": 516,
+    "down_4_plus": 228,
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-12-20 08:17:15 HKT",
+  "last_updated_hkt": "2026-12-21 08:50:21 HKT",
   "thematic": [
     {
       "symbol": "CIBR",
