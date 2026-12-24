@@ -1,21 +1,58 @@
 [
   {
+    "Date": "12/23/2026",
+    "Number of stocks up 4% plus today": "197",
+    "Number of stocks down 4% plus today": "146",
+    "5 day ratio": "2.19",
+    "10 day  ratio": "1.02",
+    "Number of stocks up 25% plus in a quarter": "1098",
+    "Number of stocks down 25% + in a quarter": "1428",
+    "Number of stocks up 25% + in a month": "203",
+    "Number of stocks down 25% + in a month": "79",
+    "Number of stocks up 50% + in a month": "33",
+    "Number of stocks down 50% + in a month": "33",
+    "Number of stocks up 13% + in 34 days": "1515",
+    "Number of stocks down 13% + in 34 days": "1898",
+    "Worden Common stock universe": "6522",
+    "T2108": "36.28",
+    "S&P": "7,377.22",
+    "colors": {
+      "Date": "none",
+      "Number of stocks up 4% plus today": "green",
+      "Number of stocks down 4% plus today": "green",
+      "5 day ratio": "green",
+      "10 day  ratio": "none",
+      "Number of stocks up 25% plus in a quarter": "none",
+      "Number of stocks down 25% + in a quarter": "none",
+      "Number of stocks up 25% + in a month": "green",
+      "Number of stocks down 25% + in a month": "green",
+      "Number of stocks up 50% + in a month": "none",
+      "Number of stocks down 50% + in a month": "green",
+      "Number of stocks up 13% + in 34 days": "none",
+      "Number of stocks down 13% + in 34 days": "none",
+      "Worden Common stock universe": "none",
+      "T2108": "none",
+      "S&P": "none"
+    },
+    "last_success_time": "2026-12-24T02:04:17.775171"
+  },
+  {
     "Date": "12/22/2026",
-    "Number of stocks up 4% plus today": "130",
-    "Number of stocks down 4% plus today": "200",
-    "5 day ratio": "2.15",
+    "Number of stocks up 4% plus today": "132",
+    "Number of stocks down 4% plus today": "206",
+    "5 day ratio": "2.13",
     "10 day  ratio": "1.08",
     "Number of stocks up 25% plus in a quarter": "1047",
-    "Number of stocks down 25% + in a quarter": "1472",
+    "Number of stocks down 25% + in a quarter": "1473",
     "Number of stocks up 25% + in a month": "171",
     "Number of stocks down 25% + in a month": "74",
     "Number of stocks up 50% + in a month": "34",
     "Number of stocks down 50% + in a month": "28",
     "Number of stocks up 13% + in 34 days": "1471",
     "Number of stocks down 13% + in 34 days": "2020",
-    "Worden Common stock universe": "6525",
-    "T2108": "32.91",
-    "S&P": "7,318.26",
+    "Worden Common stock universe": "6523",
+    "T2108": "32.54",
+    "S&P": "7,318.07",
     "colors": {
       "Date": "none",
       "Number of stocks up 4% plus today": "none",
@@ -34,7 +71,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.105100"
+    "last_success_time": "2026-12-24T02:04:17.866931"
   },
   {
     "Date": "12/21/2026",
@@ -71,7 +108,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.220834"
+    "last_success_time": "2026-12-24T02:04:17.929762"
   },
   {
     "Date": "12/18/2026",
@@ -108,7 +145,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.305835"
+    "last_success_time": "2026-12-24T02:04:17.993356"
   },
   {
     "Date": "12/17/2026",
@@ -145,7 +182,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.389166"
+    "last_success_time": "2026-12-24T02:04:18.056271"
   },
   {
     "Date": "12/16/2026",
@@ -182,7 +219,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.474525"
+    "last_success_time": "2026-12-24T02:04:18.117799"
   },
   {
     "Date": "12/15/2026",
@@ -219,7 +256,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.559018"
+    "last_success_time": "2026-12-24T02:04:18.177790"
   },
   {
     "Date": "12/14/2026",
@@ -256,7 +293,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.639053"
+    "last_success_time": "2026-12-24T02:04:18.238607"
   },
   {
     "Date": "12/11/2026",
@@ -293,7 +330,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.719554"
+    "last_success_time": "2026-12-24T02:04:18.297803"
   },
   {
     "Date": "12/10/2026",
@@ -330,7 +367,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.798514"
+    "last_success_time": "2026-12-24T02:04:18.356794"
   },
   {
     "Date": "12/9/2026",
@@ -367,7 +404,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.876609"
+    "last_success_time": "2026-12-24T02:04:18.415898"
   },
   {
     "Date": "12/8/2026",
@@ -404,7 +441,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:54.956573"
+    "last_success_time": "2026-12-24T02:04:18.483395"
   },
   {
     "Date": "12/7/2026",
@@ -441,7 +478,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.042701"
+    "last_success_time": "2026-12-24T02:04:18.540521"
   },
   {
     "Date": "12/4/2026",
@@ -478,7 +515,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.120331"
+    "last_success_time": "2026-12-24T02:04:18.596826"
   },
   {
     "Date": "12/3/2026",
@@ -515,7 +552,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.196047"
+    "last_success_time": "2026-12-24T02:04:18.653339"
   },
   {
     "Date": "12/2/2026",
@@ -552,7 +589,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.277026"
+    "last_success_time": "2026-12-24T02:04:18.713346"
   },
   {
     "Date": "12/1/2026",
@@ -589,7 +626,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.358381"
+    "last_success_time": "2026-12-24T02:04:18.772115"
   },
   {
     "Date": "11/30/2026",
@@ -626,7 +663,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.435295"
+    "last_success_time": "2026-12-24T02:04:18.832555"
   },
   {
     "Date": "11/27/2026",
@@ -663,7 +700,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.515493"
+    "last_success_time": "2026-12-24T02:04:18.891255"
   },
   {
     "Date": "11/25/2026",
@@ -700,7 +737,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.594394"
+    "last_success_time": "2026-12-24T02:04:18.949152"
   },
   {
     "Date": "11/24/2026",
@@ -737,7 +774,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.672214"
+    "last_success_time": "2026-12-24T02:04:19.005664"
   },
   {
     "Date": "11/23/2026",
@@ -774,7 +811,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.748579"
+    "last_success_time": "2026-12-24T02:04:19.074461"
   },
   {
     "Date": "11/20/2026",
@@ -811,7 +848,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.836003"
+    "last_success_time": "2026-12-24T02:04:19.130221"
   },
   {
     "Date": "11/19/2026",
@@ -848,7 +885,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.913644"
+    "last_success_time": "2026-12-24T02:04:19.186720"
   },
   {
     "Date": "11/18/2026",
@@ -885,7 +922,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:55.990617"
+    "last_success_time": "2026-12-24T02:04:19.244229"
   },
   {
     "Date": "11/17/2026",
@@ -922,7 +959,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.072486"
+    "last_success_time": "2026-12-24T02:04:19.302028"
   },
   {
     "Date": "11/16/2026",
@@ -959,7 +996,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.148778"
+    "last_success_time": "2026-12-24T02:04:19.357933"
   },
   {
     "Date": "11/13/2026",
@@ -996,7 +1033,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.235825"
+    "last_success_time": "2026-12-24T02:04:19.425558"
   },
   {
     "Date": "11/12/2026",
@@ -1033,7 +1070,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.310964"
+    "last_success_time": "2026-12-24T02:04:19.480876"
   },
   {
     "Date": "11/11/2026",
@@ -1070,7 +1107,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.386743"
+    "last_success_time": "2026-12-24T02:04:19.539265"
   },
   {
     "Date": "11/10/2026",
@@ -1107,7 +1144,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.465704"
+    "last_success_time": "2026-12-24T02:04:19.595930"
   },
   {
     "Date": "11/9/2026",
@@ -1144,7 +1181,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.544822"
+    "last_success_time": "2026-12-24T02:04:19.655598"
   },
   {
     "Date": "11/6/2026",
@@ -1181,7 +1218,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.625163"
+    "last_success_time": "2026-12-24T02:04:19.715570"
   },
   {
     "Date": "11/5/2026",
@@ -1218,7 +1255,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.702906"
+    "last_success_time": "2026-12-24T02:04:19.776362"
   },
   {
     "Date": "11/4/2026",
@@ -1255,7 +1292,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.781899"
+    "last_success_time": "2026-12-24T02:04:19.830006"
   },
   {
     "Date": "11/3/2026",
@@ -1292,7 +1329,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.857790"
+    "last_success_time": "2026-12-24T02:04:19.885977"
   },
   {
     "Date": "11/2/2026",
@@ -1329,7 +1366,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:56.935367"
+    "last_success_time": "2026-12-24T02:04:19.944174"
   },
   {
     "Date": "10/30/2026",
@@ -1366,7 +1403,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.014569"
+    "last_success_time": "2026-12-24T02:04:20.001814"
   },
   {
     "Date": "10/29/2026",
@@ -1403,7 +1440,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.093524"
+    "last_success_time": "2026-12-24T02:04:20.063533"
   },
   {
     "Date": "10/28/2026",
@@ -1440,7 +1477,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.176082"
+    "last_success_time": "2026-12-24T02:04:20.118833"
   },
   {
     "Date": "10/27/2026",
@@ -1477,7 +1514,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.253301"
+    "last_success_time": "2026-12-24T02:04:20.174428"
   },
   {
     "Date": "10/26/2026",
@@ -1514,7 +1551,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.328895"
+    "last_success_time": "2026-12-24T02:04:20.228550"
   },
   {
     "Date": "10/23/2026",
@@ -1551,7 +1588,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.403945"
+    "last_success_time": "2026-12-24T02:04:20.283463"
   },
   {
     "Date": "10/22/2026",
@@ -1588,7 +1625,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.478699"
+    "last_success_time": "2026-12-24T02:04:20.337249"
   },
   {
     "Date": "10/21/2026",
@@ -1625,7 +1662,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.557542"
+    "last_success_time": "2026-12-24T02:04:20.394433"
   },
   {
     "Date": "10/20/2026",
@@ -1662,7 +1699,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.632365"
+    "last_success_time": "2026-12-24T02:04:20.449313"
   },
   {
     "Date": "10/19/2026",
@@ -1699,7 +1736,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.707369"
+    "last_success_time": "2026-12-24T02:04:20.505462"
   },
   {
     "Date": "10/16/2026",
@@ -1736,7 +1773,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.785700"
+    "last_success_time": "2026-12-24T02:04:20.560987"
   },
   {
     "Date": "10/15/2026",
@@ -1773,7 +1810,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.860291"
+    "last_success_time": "2026-12-24T02:04:20.617250"
   },
   {
     "Date": "10/14/2026",
@@ -1810,7 +1847,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:57.938480"
+    "last_success_time": "2026-12-24T02:04:20.686767"
   },
   {
     "Date": "10/13/2026",
@@ -1847,7 +1884,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.031535"
+    "last_success_time": "2026-12-24T02:04:20.742480"
   },
   {
     "Date": "10/12/2026",
@@ -1884,7 +1921,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.106635"
+    "last_success_time": "2026-12-24T02:04:20.797353"
   },
   {
     "Date": "10/9/2026",
@@ -1921,7 +1958,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.182772"
+    "last_success_time": "2026-12-24T02:04:20.852785"
   },
   {
     "Date": "10/8/2026",
@@ -1958,7 +1995,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.258372"
+    "last_success_time": "2026-12-24T02:04:20.908362"
   },
   {
     "Date": "10/7/2026",
@@ -1995,7 +2032,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.337410"
+    "last_success_time": "2026-12-24T02:04:20.964402"
   },
   {
     "Date": "10/6/2026",
@@ -2032,7 +2069,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.413519"
+    "last_success_time": "2026-12-24T02:04:21.018917"
   },
   {
     "Date": "10/5/2026",
@@ -2069,7 +2106,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.491322"
+    "last_success_time": "2026-12-24T02:04:21.076886"
   },
   {
     "Date": "10/2/2026",
@@ -2106,7 +2143,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.566411"
+    "last_success_time": "2026-12-24T02:04:21.131535"
   },
   {
     "Date": "10/1/2026",
@@ -2143,7 +2180,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.642429"
+    "last_success_time": "2026-12-24T02:04:21.186511"
   },
   {
     "Date": "9/30/2026",
@@ -2180,7 +2217,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.717510"
+    "last_success_time": "2026-12-24T02:04:21.241354"
   },
   {
     "Date": "9/29/2026",
@@ -2217,7 +2254,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.792093"
+    "last_success_time": "2026-12-24T02:04:21.295937"
   },
   {
     "Date": "9/28/2026",
@@ -2254,7 +2291,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.871405"
+    "last_success_time": "2026-12-24T02:04:21.354729"
   },
   {
     "Date": "9/25/2026",
@@ -2291,7 +2328,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:58.947737"
+    "last_success_time": "2026-12-24T02:04:21.409933"
   },
   {
     "Date": "9/24/2026",
@@ -2328,7 +2365,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.022715"
+    "last_success_time": "2026-12-24T02:04:21.464598"
   },
   {
     "Date": "9/23/2026",
@@ -2365,7 +2402,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.097388"
+    "last_success_time": "2026-12-24T02:04:21.518905"
   },
   {
     "Date": "9/22/2026",
@@ -2402,7 +2439,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.171485"
+    "last_success_time": "2026-12-24T02:04:21.574858"
   },
   {
     "Date": "9/21/2026",
@@ -2439,7 +2476,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.246601"
+    "last_success_time": "2026-12-24T02:04:21.633458"
   },
   {
     "Date": "9/18/2026",
@@ -2476,7 +2513,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.325787"
+    "last_success_time": "2026-12-24T02:04:21.688837"
   },
   {
     "Date": "9/17/2026",
@@ -2513,7 +2550,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.400017"
+    "last_success_time": "2026-12-24T02:04:21.743871"
   },
   {
     "Date": "9/16/2026",
@@ -2550,7 +2587,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.474882"
+    "last_success_time": "2026-12-24T02:04:21.798764"
   },
   {
     "Date": "9/15/2026",
@@ -2587,7 +2624,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.549101"
+    "last_success_time": "2026-12-24T02:04:21.853251"
   },
   {
     "Date": "9/14/2026",
@@ -2624,7 +2661,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.623609"
+    "last_success_time": "2026-12-24T02:04:21.908450"
   },
   {
     "Date": "9/11/2026",
@@ -2661,7 +2698,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.705454"
+    "last_success_time": "2026-12-24T02:04:21.966726"
   },
   {
     "Date": "9/10/2026",
@@ -2698,7 +2735,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.782955"
+    "last_success_time": "2026-12-24T02:04:22.022616"
   },
   {
     "Date": "9/9/2026",
@@ -2735,7 +2772,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.857768"
+    "last_success_time": "2026-12-24T02:04:22.077832"
   },
   {
     "Date": "9/8/2026",
@@ -2772,7 +2809,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:51:59.935077"
+    "last_success_time": "2026-12-24T02:04:22.134164"
   },
   {
     "Date": "9/4/2026",
@@ -2809,7 +2846,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.011399"
+    "last_success_time": "2026-12-24T02:04:22.189592"
   },
   {
     "Date": "9/3/2026",
@@ -2846,7 +2883,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.089393"
+    "last_success_time": "2026-12-24T02:04:22.263065"
   },
   {
     "Date": "9/2/2026",
@@ -2883,7 +2920,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.181389"
+    "last_success_time": "2026-12-24T02:04:22.319612"
   },
   {
     "Date": "9/1/2026",
@@ -2920,7 +2957,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.256923"
+    "last_success_time": "2026-12-24T02:04:22.378990"
   },
   {
     "Date": "8/31/2026",
@@ -2957,7 +2994,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.335204"
+    "last_success_time": "2026-12-24T02:04:22.436310"
   },
   {
     "Date": "8/28/2026",
@@ -2994,7 +3031,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.414177"
+    "last_success_time": "2026-12-24T02:04:22.494531"
   },
   {
     "Date": "8/27/2026",
@@ -3031,7 +3068,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.495615"
+    "last_success_time": "2026-12-24T02:04:22.550793"
   },
   {
     "Date": "8/26/2026",
@@ -3068,7 +3105,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.574131"
+    "last_success_time": "2026-12-24T02:04:22.608584"
   },
   {
     "Date": "8/25/2026",
@@ -3105,7 +3142,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.651594"
+    "last_success_time": "2026-12-24T02:04:22.663771"
   },
   {
     "Date": "8/24/2026",
@@ -3142,7 +3179,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.727441"
+    "last_success_time": "2026-12-24T02:04:22.719990"
   },
   {
     "Date": "8/21/2026",
@@ -3179,7 +3216,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.802709"
+    "last_success_time": "2026-12-24T02:04:22.775944"
   },
   {
     "Date": "8/20/2026",
@@ -3216,7 +3253,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.879927"
+    "last_success_time": "2026-12-24T02:04:22.830986"
   },
   {
     "Date": "8/19/2026",
@@ -3253,7 +3290,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:00.955204"
+    "last_success_time": "2026-12-24T02:04:22.888686"
   },
   {
     "Date": "8/18/2026",
@@ -3290,7 +3327,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.031236"
+    "last_success_time": "2026-12-24T02:04:22.945008"
   },
   {
     "Date": "8/17/2026",
@@ -3327,7 +3364,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.113006"
+    "last_success_time": "2026-12-24T02:04:23.001265"
   },
   {
     "Date": "8/14/2026",
@@ -3364,7 +3401,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.189040"
+    "last_success_time": "2026-12-24T02:04:23.056652"
   },
   {
     "Date": "8/13/2026",
@@ -3401,7 +3438,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.263585"
+    "last_success_time": "2026-12-24T02:04:23.112477"
   },
   {
     "Date": "8/12/2026",
@@ -3438,7 +3475,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.338279"
+    "last_success_time": "2026-12-24T02:04:23.167619"
   },
   {
     "Date": "8/11/2026",
@@ -3475,7 +3512,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.414430"
+    "last_success_time": "2026-12-24T02:04:23.226652"
   },
   {
     "Date": "8/10/2026",
@@ -3512,7 +3549,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.494762"
+    "last_success_time": "2026-12-24T02:04:23.282645"
   },
   {
     "Date": "8/7/2026",
@@ -3549,7 +3586,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.569771"
+    "last_success_time": "2026-12-24T02:04:23.338716"
   },
   {
     "Date": "8/6/2026",
@@ -3586,7 +3623,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.643902"
+    "last_success_time": "2026-12-24T02:04:23.395617"
   },
   {
     "Date": "8/5/2026",
@@ -3623,7 +3660,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.718530"
+    "last_success_time": "2026-12-24T02:04:23.451487"
   },
   {
     "Date": "8/4/2026",
@@ -3660,7 +3697,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.793564"
+    "last_success_time": "2026-12-24T02:04:23.514586"
   },
   {
     "Date": "8/3/2026",
@@ -3697,7 +3734,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.876729"
+    "last_success_time": "2026-12-24T02:04:23.570902"
   },
   {
     "Date": "7/31/2026",
@@ -3734,7 +3771,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:01.954355"
+    "last_success_time": "2026-12-24T02:04:23.626297"
   },
   {
     "Date": "7/30/2026",
@@ -3771,7 +3808,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.031696"
+    "last_success_time": "2026-12-24T02:04:23.682552"
   },
   {
     "Date": "7/29/2026",
@@ -3808,7 +3845,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.106953"
+    "last_success_time": "2026-12-24T02:04:23.738795"
   },
   {
     "Date": "7/28/2026",
@@ -3845,7 +3882,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.181996"
+    "last_success_time": "2026-12-24T02:04:23.794817"
   },
   {
     "Date": "7/27/2026",
@@ -3882,7 +3919,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.257098"
+    "last_success_time": "2026-12-24T02:04:23.852799"
   },
   {
     "Date": "7/24/2026",
@@ -3919,7 +3956,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.335856"
+    "last_success_time": "2026-12-24T02:04:23.908562"
   },
   {
     "Date": "7/23/2026",
@@ -3956,7 +3993,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.411164"
+    "last_success_time": "2026-12-24T02:04:23.964080"
   },
   {
     "Date": "7/22/2026",
@@ -3993,7 +4030,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.486211"
+    "last_success_time": "2026-12-24T02:04:24.020547"
   },
   {
     "Date": "7/21/2026",
@@ -4030,7 +4067,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.560828"
+    "last_success_time": "2026-12-24T02:04:24.076329"
   },
   {
     "Date": "7/20/2026",
@@ -4067,7 +4104,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.635133"
+    "last_success_time": "2026-12-24T02:04:24.148557"
   },
   {
     "Date": "7/17/2026",
@@ -4104,7 +4141,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.728332"
+    "last_success_time": "2026-12-24T02:04:24.205513"
   },
   {
     "Date": "7/16/2026",
@@ -4141,7 +4178,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.804781"
+    "last_success_time": "2026-12-24T02:04:24.263699"
   },
   {
     "Date": "7/15/2026",
@@ -4178,7 +4215,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.880306"
+    "last_success_time": "2026-12-24T02:04:24.318908"
   },
   {
     "Date": "7/14/2026",
@@ -4215,7 +4252,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:02.956432"
+    "last_success_time": "2026-12-24T02:04:24.374101"
   },
   {
     "Date": "7/13/2026",
@@ -4252,7 +4289,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.037462"
+    "last_success_time": "2026-12-24T02:04:24.429255"
   },
   {
     "Date": "7/10/2026",
@@ -4289,7 +4326,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.113190"
+    "last_success_time": "2026-12-24T02:04:24.485685"
   },
   {
     "Date": "7/9/2026",
@@ -4326,7 +4363,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.188750"
+    "last_success_time": "2026-12-24T02:04:24.544941"
   },
   {
     "Date": "7/8/2026",
@@ -4363,7 +4400,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.269927"
+    "last_success_time": "2026-12-24T02:04:24.614843"
   },
   {
     "Date": "7/7/2026",
@@ -4400,7 +4437,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.360823"
+    "last_success_time": "2026-12-24T02:04:24.669790"
   },
   {
     "Date": "7/6/2026",
@@ -4437,7 +4474,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.436377"
+    "last_success_time": "2026-12-24T02:04:24.723510"
   },
   {
     "Date": "7/2/2026",
@@ -4474,7 +4511,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.510643"
+    "last_success_time": "2026-12-24T02:04:24.780084"
   },
   {
     "Date": "7/1/2026",
@@ -4511,7 +4548,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.584802"
+    "last_success_time": "2026-12-24T02:04:24.840736"
   },
   {
     "Date": "6/30/2026",
@@ -4548,7 +4585,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.665029"
+    "last_success_time": "2026-12-24T02:04:24.894427"
   },
   {
     "Date": "6/29/2026",
@@ -4585,7 +4622,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.740044"
+    "last_success_time": "2026-12-24T02:04:24.949857"
   },
   {
     "Date": "6/26/2026",
@@ -4622,7 +4659,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.816019"
+    "last_success_time": "2026-12-24T02:04:25.004487"
   },
   {
     "Date": "6/25/2026",
@@ -4659,7 +4696,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.890812"
+    "last_success_time": "2026-12-24T02:04:25.059071"
   },
   {
     "Date": "6/24/2026",
@@ -4696,7 +4733,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:03.967169"
+    "last_success_time": "2026-12-24T02:04:25.117635"
   },
   {
     "Date": "6/23/2026",
@@ -4733,7 +4770,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.043317"
+    "last_success_time": "2026-12-24T02:04:25.171704"
   },
   {
     "Date": "6/22/2026",
@@ -4770,7 +4807,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.122878"
+    "last_success_time": "2026-12-24T02:04:25.227284"
   },
   {
     "Date": "6/18/2026",
@@ -4807,7 +4844,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.198477"
+    "last_success_time": "2026-12-24T02:04:25.281003"
   },
   {
     "Date": "6/17/2026",
@@ -4844,7 +4881,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.273925"
+    "last_success_time": "2026-12-24T02:04:25.336987"
   },
   {
     "Date": "6/16/2026",
@@ -4881,7 +4918,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.348047"
+    "last_success_time": "2026-12-24T02:04:25.391567"
   },
   {
     "Date": "6/15/2026",
@@ -4918,7 +4955,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.423094"
+    "last_success_time": "2026-12-24T02:04:25.449683"
   },
   {
     "Date": "6/12/2026",
@@ -4955,7 +4992,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.502638"
+    "last_success_time": "2026-12-24T02:04:25.504045"
   },
   {
     "Date": "6/11/2026",
@@ -4992,7 +5029,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.576774"
+    "last_success_time": "2026-12-24T02:04:25.558324"
   },
   {
     "Date": "6/10/2026",
@@ -5029,7 +5066,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.651552"
+    "last_success_time": "2026-12-24T02:04:25.611928"
   },
   {
     "Date": "6/9/2026",
@@ -5066,7 +5103,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.726692"
+    "last_success_time": "2026-12-24T02:04:25.667873"
   },
   {
     "Date": "6/8/2026",
@@ -5103,7 +5140,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.804701"
+    "last_success_time": "2026-12-24T02:04:25.726440"
   },
   {
     "Date": "6/5/2026",
@@ -5140,7 +5177,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.884626"
+    "last_success_time": "2026-12-24T02:04:25.781365"
   },
   {
     "Date": "6/4/2026",
@@ -5177,7 +5214,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:04.971384"
+    "last_success_time": "2026-12-24T02:04:25.836622"
   },
   {
     "Date": "6/3/2026",
@@ -5214,7 +5251,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.061580"
+    "last_success_time": "2026-12-24T02:04:25.891340"
   },
   {
     "Date": "6/2/2026",
@@ -5251,7 +5288,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.146694"
+    "last_success_time": "2026-12-24T02:04:25.947786"
   },
   {
     "Date": "6/1/2026",
@@ -5288,7 +5325,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.233031"
+    "last_success_time": "2026-12-24T02:04:26.007001"
   },
   {
     "Date": "5/29/2026",
@@ -5325,7 +5362,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.318284"
+    "last_success_time": "2026-12-24T02:04:26.063780"
   },
   {
     "Date": "5/28/2026",
@@ -5362,7 +5399,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.409067"
+    "last_success_time": "2026-12-24T02:04:26.118288"
   },
   {
     "Date": "5/27/2026",
@@ -5399,7 +5436,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.493656"
+    "last_success_time": "2026-12-24T02:04:26.173825"
   },
   {
     "Date": "5/26/2026",
@@ -5436,7 +5473,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.581143"
+    "last_success_time": "2026-12-24T02:04:26.230904"
   },
   {
     "Date": "5/22/2026",
@@ -5473,7 +5510,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.666347"
+    "last_success_time": "2026-12-24T02:04:26.286329"
   },
   {
     "Date": "5/21/2026",
@@ -5510,7 +5547,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.751145"
+    "last_success_time": "2026-12-24T02:04:26.359662"
   },
   {
     "Date": "5/20/2026",
@@ -5547,7 +5584,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.850027"
+    "last_success_time": "2026-12-24T02:04:26.415435"
   },
   {
     "Date": "5/19/2026",
@@ -5584,7 +5621,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:05.943856"
+    "last_success_time": "2026-12-24T02:04:26.470409"
   },
   {
     "Date": "5/18/2026",
@@ -5621,7 +5658,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.030956"
+    "last_success_time": "2026-12-24T02:04:26.525870"
   },
   {
     "Date": "5/15/2026",
@@ -5658,7 +5695,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.115440"
+    "last_success_time": "2026-12-24T02:04:26.582041"
   },
   {
     "Date": "5/14/2026",
@@ -5695,7 +5732,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.203617"
+    "last_success_time": "2026-12-24T02:04:26.638189"
   },
   {
     "Date": "5/13/2026",
@@ -5732,7 +5769,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.291064"
+    "last_success_time": "2026-12-24T02:04:26.696719"
   },
   {
     "Date": "5/12/2026",
@@ -5769,7 +5806,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.376346"
+    "last_success_time": "2026-12-24T02:04:26.753191"
   },
   {
     "Date": "5/11/2026",
@@ -5806,7 +5843,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.458274"
+    "last_success_time": "2026-12-24T02:04:26.808741"
   },
   {
     "Date": "5/8/2026",
@@ -5843,7 +5880,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.532652"
+    "last_success_time": "2026-12-24T02:04:26.863229"
   },
   {
     "Date": "5/7/2026",
@@ -5880,7 +5917,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.606768"
+    "last_success_time": "2026-12-24T02:04:26.917715"
   },
   {
     "Date": "5/6/2026",
@@ -5917,7 +5954,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.680502"
+    "last_success_time": "2026-12-24T02:04:26.973763"
   },
   {
     "Date": "5/5/2026",
@@ -5954,7 +5991,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.755630"
+    "last_success_time": "2026-12-24T02:04:27.033274"
   },
   {
     "Date": "5/4/2026",
@@ -5991,7 +6028,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.838130"
+    "last_success_time": "2026-12-24T02:04:27.088431"
   },
   {
     "Date": "5/1/2026",
@@ -6028,7 +6065,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.913599"
+    "last_success_time": "2026-12-24T02:04:27.144413"
   },
   {
     "Date": "4/30/2026",
@@ -6065,7 +6102,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:06.990120"
+    "last_success_time": "2026-12-24T02:04:27.199519"
   },
   {
     "Date": "4/29/2026",
@@ -6102,7 +6139,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.064752"
+    "last_success_time": "2026-12-24T02:04:27.257571"
   },
   {
     "Date": "4/28/2026",
@@ -6139,7 +6176,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.141586"
+    "last_success_time": "2026-12-24T02:04:27.317842"
   },
   {
     "Date": "4/27/2026",
@@ -6176,7 +6213,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.216099"
+    "last_success_time": "2026-12-24T02:04:27.373426"
   },
   {
     "Date": "4/24/2026",
@@ -6213,7 +6250,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.294549"
+    "last_success_time": "2026-12-24T02:04:27.427401"
   },
   {
     "Date": "4/23/2026",
@@ -6250,7 +6287,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.368686"
+    "last_success_time": "2026-12-24T02:04:27.483805"
   },
   {
     "Date": "4/22/2026",
@@ -6287,7 +6324,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.442452"
+    "last_success_time": "2026-12-24T02:04:27.539069"
   },
   {
     "Date": "4/21/2026",
@@ -6324,7 +6361,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.516677"
+    "last_success_time": "2026-12-24T02:04:27.597900"
   },
   {
     "Date": "4/20/2026",
@@ -6361,7 +6398,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.590734"
+    "last_success_time": "2026-12-24T02:04:27.654826"
   },
   {
     "Date": "4/17/2026",
@@ -6398,7 +6435,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.671987"
+    "last_success_time": "2026-12-24T02:04:27.710031"
   },
   {
     "Date": "4/16/2026",
@@ -6435,7 +6472,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.746335"
+    "last_success_time": "2026-12-24T02:04:27.765704"
   },
   {
     "Date": "4/15/2026",
@@ -6472,7 +6509,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.822077"
+    "last_success_time": "2026-12-24T02:04:27.820336"
   },
   {
     "Date": "4/14/2026",
@@ -6509,7 +6546,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.895676"
+    "last_success_time": "2026-12-24T02:04:27.875808"
   },
   {
     "Date": "4/13/2026",
@@ -6546,7 +6583,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:07.970989"
+    "last_success_time": "2026-12-24T02:04:27.932741"
   },
   {
     "Date": "4/10/2026",
@@ -6583,7 +6620,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.050414"
+    "last_success_time": "2026-12-24T02:04:27.987132"
   },
   {
     "Date": "4/9/2026",
@@ -6620,7 +6657,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.123970"
+    "last_success_time": "2026-12-24T02:04:28.042181"
   },
   {
     "Date": "4/8/2026",
@@ -6657,7 +6694,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.197944"
+    "last_success_time": "2026-12-24T02:04:28.096338"
   },
   {
     "Date": "4/7/2026",
@@ -6694,7 +6731,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.271954"
+    "last_success_time": "2026-12-24T02:04:28.150559"
   },
   {
     "Date": "4/6/2026",
@@ -6731,7 +6768,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.345848"
+    "last_success_time": "2026-12-24T02:04:28.209286"
   },
   {
     "Date": "4/2/2026",
@@ -6768,7 +6805,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.419908"
+    "last_success_time": "2026-12-24T02:04:28.263878"
   },
   {
     "Date": "4/1/2026",
@@ -6805,7 +6842,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.498210"
+    "last_success_time": "2026-12-24T02:04:28.318762"
   },
   {
     "Date": "3/31/2026",
@@ -6842,7 +6879,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.573362"
+    "last_success_time": "2026-12-24T02:04:28.372937"
   },
   {
     "Date": "3/30/2026",
@@ -6879,7 +6916,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.647172"
+    "last_success_time": "2026-12-24T02:04:28.426731"
   },
   {
     "Date": "3/27/2026",
@@ -6916,7 +6953,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.721555"
+    "last_success_time": "2026-12-24T02:04:28.481735"
   },
   {
     "Date": "3/26/2026",
@@ -6953,7 +6990,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.794911"
+    "last_success_time": "2026-12-24T02:04:28.542138"
   },
   {
     "Date": "3/25/2026",
@@ -6990,7 +7027,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.873900"
+    "last_success_time": "2026-12-24T02:04:28.596562"
   },
   {
     "Date": "3/24/2026",
@@ -7027,7 +7064,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:08.948186"
+    "last_success_time": "2026-12-24T02:04:28.651001"
   },
   {
     "Date": "3/23/2026",
@@ -7064,7 +7101,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.023059"
+    "last_success_time": "2026-12-24T02:04:28.705958"
   },
   {
     "Date": "3/20/2026",
@@ -7101,7 +7138,7 @@
       "T2108": "green",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.096750"
+    "last_success_time": "2026-12-24T02:04:28.760802"
   },
   {
     "Date": "3/19/2026",
@@ -7138,7 +7175,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.170639"
+    "last_success_time": "2026-12-24T02:04:28.835566"
   },
   {
     "Date": "3/18/2026",
@@ -7175,7 +7212,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.244267"
+    "last_success_time": "2026-12-24T02:04:28.890909"
   },
   {
     "Date": "3/17/2026",
@@ -7212,7 +7249,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.337839"
+    "last_success_time": "2026-12-24T02:04:28.947392"
   },
   {
     "Date": "3/16/2026",
@@ -7249,7 +7286,7 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.412119"
+    "last_success_time": "2026-12-24T02:04:29.002406"
   },
   {
     "Date": "3/13/2026",
@@ -7286,43 +7323,6 @@
       "T2108": "none",
       "S&P": "none"
     },
-    "last_success_time": "2026-12-23T01:52:09.486614"
-  },
-  {
-    "Date": "3/12/2026",
-    "Number of stocks up 4% plus today": "152",
-    "Number of stocks down 4% plus today": "635",
-    "5 day ratio": "0.74",
-    "10 day  ratio": "0.78",
-    "Number of stocks up 25% plus in a quarter": "1023",
-    "Number of stocks down 25% + in a quarter": "1329",
-    "Number of stocks up 25% + in a month": "112",
-    "Number of stocks down 25% + in a month": "208",
-    "Number of stocks up 50% + in a month": "25",
-    "Number of stocks down 50% + in a month": "25",
-    "Number of stocks up 13% + in 34 days": "1226",
-    "Number of stocks down 13% + in 34 days": "2289",
-    "Worden Common stock universe": "6389",
-    "T2108": "25.47",
-    "S&P": "6,672.62",
-    "colors": {
-      "Date": "none",
-      "Number of stocks up 4% plus today": "none",
-      "Number of stocks down 4% plus today": "none",
-      "5 day ratio": "none",
-      "10 day  ratio": "none",
-      "Number of stocks up 25% plus in a quarter": "none",
-      "Number of stocks down 25% + in a quarter": "none",
-      "Number of stocks up 25% + in a month": "none",
-      "Number of stocks down 25% + in a month": "none",
-      "Number of stocks up 50% + in a month": "none",
-      "Number of stocks down 50% + in a month": "green",
-      "Number of stocks up 13% + in 34 days": "none",
-      "Number of stocks down 13% + in 34 days": "none",
-      "Worden Common stock universe": "none",
-      "T2108": "none",
-      "S&P": "none"
-    },
-    "last_success_time": "2026-12-23T01:52:09.563947"
+    "last_success_time": "2026-12-24T02:04:29.058922"
   }
 ]
