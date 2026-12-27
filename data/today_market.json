@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_hkt": "2026-12-26 09:54",
-    "generated_et": "2026-12-25 20:54",
-    "date": "2026-12-25",
+    "generated_hkt": "2026-12-27 09:05",
+    "generated_et": "2026-12-26 20:05",
+    "date": "2026-12-26",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-12-26 09:54:56 HKT"
+    "last_updated_hkt": "2026-12-27 09:05:39 HKT"
   },
   "macro": {
     "VIX": {
@@ -35,9 +35,9 @@
       "change_1d_pct": -0.44
     },
     "BTC": {
-      "price": 49974.9609,
-      "change_1d": 787.4648,
-      "change_1d_pct": 1.6
+      "price": 49155.3984,
+      "change_1d": -700.7305,
+      "change_1d_pct": -1.41
     }
   },
   "indices": {
@@ -1315,7 +1315,7 @@
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-12-26 09:54:56 HKT",
+  "last_updated_hkt": "2026-12-27 09:05:39 HKT",
   "thematic": [
     {
       "symbol": "XLRE",
