@@ -1,43 +1,43 @@
 {
   "meta": {
-    "generated_hkt": "2026-12-29 12:03",
-    "generated_et": "2026-12-28 23:03",
-    "date": "2026-12-28",
+    "generated_hkt": "2026-12-30 10:19",
+    "generated_et": "2026-12-29 21:19",
+    "date": "2026-12-29",
     "source": "Yahoo Finance + CNN + NAAIM + Finviz + Barchart",
     "rsi_method": "Wilder SMMA (EWM alpha=1/14)",
     "schema_version": "4.2",
-    "last_updated_hkt": "2026-12-29 12:04:12 HKT"
+    "last_updated_hkt": "2026-12-30 10:19:32 HKT"
   },
   "macro": {
     "VIX": {
-      "price": 15.43,
-      "change_1d": 0.61,
-      "change_1d_pct": 4.12
+      "price": 15.55,
+      "change_1d": 0.12,
+      "change_1d_pct": 0.78
     },
     "DXY": {
-      "price": 106.456,
-      "change_1d": 0.396,
-      "change_1d_pct": 0.37
+      "price": 106.785,
+      "change_1d": 0.385,
+      "change_1d_pct": 0.36
     },
     "TNX_10Y": {
-      "price": 5.036,
-      "change_1d": 0.008,
-      "change_1d_pct": 0.16
+      "price": 5.064,
+      "change_1d": 0.028,
+      "change_1d_pct": 0.56
     },
     "GOLD": {
-      "price": 3627.0,
-      "change_1d": -19.7,
-      "change_1d_pct": -0.54
+      "price": 3556.8,
+      "change_1d": -46.3001,
+      "change_1d_pct": -1.29
     },
     "OIL_WTI": {
-      "price": 80.83,
-      "change_1d": -0.1,
-      "change_1d_pct": -0.12
+      "price": 78.23,
+      "change_1d": -1.66,
+      "change_1d_pct": -2.08
     },
     "BTC": {
-      "price": 49137.7109,
-      "change_1d": -99.2774,
-      "change_1d_pct": -0.2
+      "price": 48198.0,
+      "change_1d": -767.0312,
+      "change_1d_pct": -1.57
     }
   },
   "indices": {
@@ -53,13 +53,13 @@
       "vs_ma200_pct": 0.73,
       "vs20ma": "Green",
       "status": "ABOVE ALL",
-      "ad_ratio": 0.961,
+      "ad_ratio": 0.709,
       "ad_detail": {
-        "advances": 246,
-        "declines": 256,
-        "unchanged": 1,
+        "advances": 207,
+        "declines": 292,
+        "unchanged": 4,
         "total": 503,
-        "ad_ratio": 0.961,
+        "ad_ratio": 0.709,
         "source": "Finviz screener (S&P 500)"
       }
     },
@@ -75,13 +75,13 @@
       "vs_ma200_pct": -1.22,
       "vs20ma": "Green",
       "status": "MIXED",
-      "ad_ratio": 0.772,
+      "ad_ratio": 0.603,
       "ad_detail": {
-        "advances": 44,
-        "declines": 57,
+        "advances": 38,
+        "declines": 63,
         "unchanged": 0,
         "total": 101,
-        "ad_ratio": 0.772,
+        "ad_ratio": 0.603,
         "source": "Finviz screener (NASDAQ 100)"
       }
     },
@@ -119,30 +119,30 @@
       "vs_ma200_pct": -4.13,
       "vs20ma": "Red",
       "status": "BELOW ALL",
-      "ad_ratio": 0.705,
+      "ad_ratio": 0.806,
       "ad_detail": {
-        "advances": 804,
-        "declines": 1140,
-        "unchanged": 40,
+        "advances": 868,
+        "declines": 1077,
+        "unchanged": 39,
         "total": 1984,
-        "ad_ratio": 0.705,
+        "ad_ratio": 0.806,
         "source": "Finviz screener (Russell 2000)"
       }
     }
   },
   "sentiment": {
     "fear_greed": {
-      "score": 52.29,
+      "score": 49.17,
       "rating": "neutral",
-      "timestamp": "2026-12-28T23:59:42+00:00",
-      "prev_close": 54.29,
-      "prev_1w": 43.26,
+      "timestamp": "2026-12-29T23:59:46+00:00",
+      "prev_close": 52.29,
+      "prev_1w": 48.89,
       "prev_1m": 29.46,
-      "prev_1y": 54.86,
+      "prev_1y": 47.89,
       "source": "CNN Fear & Greed API"
     },
     "put_call": {
-      "value": 0.7102,
+      "value": 0.7251,
       "rating": "extreme fear",
       "source": "CNN Fear & Greed (5-day avg equity P/C ratio)"
     },
@@ -1223,21 +1223,21 @@
   "breadth": {
     "sp500": {
       "total": 503,
-      "above_20ma": 332,
-      "above_50ma": 263,
-      "above_200ma": 291,
-      "pct_above_20ma": 66.0,
-      "pct_above_50ma": 52.3,
-      "pct_above_200ma": 57.9
+      "above_20ma": 327,
+      "above_50ma": 254,
+      "above_200ma": 283,
+      "pct_above_20ma": 65.0,
+      "pct_above_50ma": 50.5,
+      "pct_above_200ma": 56.3
     },
     "nasdaq100": {
       "total": 101,
-      "above_20ma": 71,
-      "above_50ma": 49,
-      "above_200ma": 57,
-      "pct_above_20ma": 70.3,
-      "pct_above_50ma": 48.5,
-      "pct_above_200ma": 56.4,
+      "above_20ma": 72,
+      "above_50ma": 48,
+      "above_200ma": 56,
+      "pct_above_20ma": 71.3,
+      "pct_above_50ma": 47.5,
+      "pct_above_200ma": 55.4,
       "source": "Finviz idx_ndx (NASDAQ 100 constituents)"
     },
     "dji30": {
@@ -1252,12 +1252,12 @@
     },
     "russell2000": {
       "total": 1984,
-      "above_20ma": 871,
-      "above_50ma": 693,
-      "above_200ma": 668,
-      "pct_above_20ma": 43.9,
-      "pct_above_50ma": 34.9,
-      "pct_above_200ma": 33.7
+      "above_20ma": 857,
+      "above_50ma": 686,
+      "above_200ma": 661,
+      "pct_above_20ma": 43.2,
+      "pct_above_50ma": 34.6,
+      "pct_above_200ma": 33.3
     },
     "source": "Finviz Screener v4.1 (with retry)",
     "market_wide_advance_decline": {
@@ -1267,27 +1267,27 @@
     },
     "index_ad_ratios": {
       "SPY": {
-        "advances": 246,
-        "declines": 256,
-        "unchanged": 1,
+        "advances": 207,
+        "declines": 292,
+        "unchanged": 4,
         "total": 503,
-        "ad_ratio": 0.961,
+        "ad_ratio": 0.709,
         "source": "Finviz screener (S&P 500)"
       },
       "QQQ": {
-        "advances": 44,
-        "declines": 57,
+        "advances": 38,
+        "declines": 63,
         "unchanged": 0,
         "total": 101,
-        "ad_ratio": 0.772,
+        "ad_ratio": 0.603,
         "source": "Finviz screener (NASDAQ 100)"
       },
       "IWM": {
-        "advances": 804,
-        "declines": 1140,
-        "unchanged": 40,
+        "advances": 868,
+        "declines": 1077,
+        "unchanged": 39,
         "total": 1984,
-        "ad_ratio": 0.705,
+        "ad_ratio": 0.806,
         "source": "Finviz screener (Russell 2000)"
       },
       "DIA": {
@@ -1308,14 +1308,14 @@
   },
   "stockbee_mm": {
     "source": "Stockbee Market Monitor (dynamic via stockbee_mm.json)",
-    "latest_date": "12/24/2026",
-    "t2108": 39.5,
-    "up_4_plus": 130,
-    "down_4_plus": 42,
+    "latest_date": "12/28/2026",
+    "t2108": 38.07,
+    "up_4_plus": 158,
+    "down_4_plus": 285,
     "data_stale": false
   },
   "data_status": "fresh",
-  "last_updated_hkt": "2026-12-29 12:04:12 HKT",
+  "last_updated_hkt": "2026-12-30 10:19:32 HKT",
   "thematic": [
     {
       "symbol": "XLRE",
